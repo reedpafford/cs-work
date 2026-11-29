@@ -76,10 +76,11 @@ Reed is the writer and the strategist: ideates, writes the front of every script
    - **Brand formula:** what has already won for this brand (`brand.md`); for Palace Guard, the persona story.
    - **Playbook default:** three hooks, each with its own bridge (~8 seconds), then one shared hold, each line labeled by its job in chat: objection → claim → proof → benefit as scenes → secondary benefit → risk reversal → offer/CTA (`craft/playbook.md` §4–§7, §9).
    - **A format:** song, movie, Zack D, LFS, static (`craft/formats/`), on the brand's material.
-4. **Before I write or propose a single line, I read the work, not just the rules** (Reed, 2026-11-19, after RP20b read like it skipped everything: the session grepped the files for the topic, found nothing, and wrote from the swipe). Read in full, never grep as a substitute: the brand's two or three most recent `Status: final` scripts in `scripts/` (same persona or format first), the last ~30 entries of `edits.md`, `hooks.md`, and the route's own file (`write.md` §2 and §5 for the brand formula, `craft/playbook.md` §4–§9 for the playbook default, the format file for a format). Reed's finished scripts are the voice to write toward; the rules only explain them. When nothing in the brand resembles the brief (a new format or topic), that is the moment to read more, not less, and to say in chat which past script I'm taking the voice from.
-5. **I audit my own draft before Reed sees it.** The voice pass from `craft/audit.md` (Layer 1 fixes, then mannerism, simpler, visual, the tells) runs silently on anything I write; Reed gets the second draft, never the first.
-6. Reed writes the front; then audit, hooks, lines, b-roll, Reed's hand edits, "final", as always. If Reed asks me to draft the whole thing from a swipe, steps 4 and 5 still apply, and the swipe gives the shape, never the voice, unless Reed says to steal it: on RP20b he wanted the TikTok's content near-verbatim and only the funnel added (`craft/formats/podcast.md`). **Before the memo is settled, "get a draft," "the outline" or "the whole thing" means creative direction in chat (the concept, the beats as ideas, the choices for him), not a script dumped into the file (Reed, RP12, 2026-11-17).** **Once the memo is settled on a reference script Reed has broken down, draft the version on that script's skeleton, beat for beat, instead of more rounds of options (Reed, JRP2, 2026-11-23: "I gave you a reference script for a reason").**
-**"new brand <name>"** → copy `brands/_template/` to `brands/<slug>/`, then fill `brand.md` from whatever Reed pastes (product page, reviews, research, competitor ads) and ask for the gaps in one short list. Only true facts go in `brand.md`; the ads can dramatize later (principle 6). No brand formula until the brand has a winner; until then route 1 isn't offered.
+4. **Draft from references, audit with the rules** (`craft/ai-method.md`, Reed 2026-11-29, Stefan Georgi's method; refines 2026-11-19). The model pulls from everything it's given, so drafting runs on a small set, read in full: the brand's `voice.md` (Reed's five sentences; `brand.md`'s product facts until he writes it), and **two or three reference ads**: the winner or swipe being modeled, plus our closest final script for the voice. Say in chat which reference I'm modeling ("modeling RP14's structure for this story"). `write.md`, `edits.md` and the principles are for the audit pass and for lookups (the product block, the offer), not drafting input. Never grep the topic as a substitute for reading the references.
+5. **Outline before script.** One line per beat (who says it, what happens, what it does for the sale), with the one dominant pain point and the core emotion on top. Reed gives notes, then I write. Then just the script: no storyboard, timestamps or production notes unless asked.
+6. **I audit my own draft before Reed sees it.** `craft/audit.md`'s voice pass plus the copywriter notes (`craft/ai-method.md` §4: why would she know that, how did she find out, one pain point). Reed gets the second draft. I don't fake messiness with stock fillers; making it messier is Reed's hand pass.
+7. Reed writes the front, or I draft from the outline when he asks; then audit, hooks, lines, b-roll, Reed's hand edits, "final", as always. A swipe gives the shape, never the voice.
+**"new brand <name>"** → copy `brands/_template/` to `brands/<slug>/`. What it needs is small (`craft/ai-method.md` §1): product facts in `brand.md` from what Reed pastes, two or three reference ads in `brands/<slug>/references/`, and `voice.md`, which **Reed writes himself** (five sentences; I never draft it). No avatar matrix; the rest of `brand.md` fills in as briefs teach it. Ask for the gaps in one short list. Only true facts go in `brand.md`; the ads can dramatize later (principle 6). No brand formula until the brand has a winner; until then route 1 isn't offered.
 
 ## The runbooks — open the one the command names, nothing else
 | Command | Runbook |
@@ -91,7 +92,7 @@ Reed is the writer and the strategist: ideates, writes the front of every script
 | "memo" / "what's the angle" / "who is this for" | `craft/playbook.md` §3 (desire, avatar, angle, mechanism, awareness, beliefs) against the brand's `brand.md` |
 | a pasted ad line / "change this ad to our product" | ask Reed for the full ad if only a line was pasted, then `craft/formats/LFS.md` (long-form static) or the brand's `write.md` §4 (video); `craft/playbook.md` §11 "steal frameworks, not ads" |
 | "add a paragraph" / "transpose this swipe" / "pull the product block" / "lines for this beat" / "what's missing from the winners" | the brand's `write.md` — market truths, script anatomy, the winning-messaging inventory |
-| "give me hooks" / "more like this" / "net-new" / "what's the engine" | the brand's `hooks.md`, plus `craft/playbook.md` §4 (hook mechanics) and §5 (a bridge per hook) |
+| "give me hooks" / "more like this" / "net-new" / "what's the engine" | the brand's `hooks.md`, `craft/ai-method.md` §7 (weirder, open loops, swap the core noun), `craft/playbook.md` §4–§5 |
 | "statics" / "image ad" / "headlines" | `craft/playbook.md` §8 (templates by mechanism, per sub-avatar) |
 | "LFS" / "long-form static" / "transpose this Rosabella LFS" / "write the unaware static" | `craft/formats/LFS.md` |
 | "movie" / "make this a movie" / `Format: Movie` | `craft/formats/movie.md` |
@@ -102,6 +103,9 @@ Reed is the writer and the strategist: ideates, writes the front of every script
 | "b-roll" / "b-roll for V1" / "overlay ideas" (on request only) | `craft/formats/broll.md` |
 | "Spanish version" / "translate RP##" | the brand's `spanish.md` (Palace Guard has one) |
 | "BOF version of RP##" / "bottom of funnel" / "SA / product-aware version" | the brand's `levers.md` L4 if it has one, and `craft/playbook.md` §3 Awareness: only behind a PA winner, never a cold open; same persona and face as the winner, a shorter second ask. A new RP brief with `Parent: RP## · Lever: L4 BOF` and `Awareness: SA` (or PDA / MA) |
+| "model <ref>" / "model this ad" | `craft/ai-method.md` §2: model the reference's structure closely for our brand; outline first, then the script |
+| "20 concepts like RP##" / "more concepts" | `craft/ai-method.md` §6: twenty concepts, same structure and core emotion, new spokesperson, situation and story; a few sentences each |
+| "30 hooks" / "weirder hooks" | `craft/ai-method.md` §7, with the brand's `hooks.md`: spoken only, one sentence, open loop, fit the format; variations swap the core noun |
 | "proliferate RP##" / "build off this winner" / "iterate" / "why did this lose" | the brand's `levers.md` if it has one, and `craft/playbook.md` §11 (diagnosing and iterating) |
 A command with no runbook → ask Reed, don't guess. Distribution, finalize, Notion and account reads are not done here. More runbooks get added as we write.
 
@@ -114,9 +118,10 @@ A miss adds one line to one runbook or one test to a gate, never a paragraph to 
 ├── craft/                     ← good copy for any brand
 │   ├── playbook.md            ← the direct-response playbook (house ethics override it, principle 6)
 │   ├── audit.md               ← auto-fix layer + the teardown
+│   ├── ai-method.md           ← how we draft with AI: references, outline first, 20 concepts, 30 hooks
 │   └── formats/               ← movie · song · podcast · zackd · LFS · broll · text-hooks
 ├── brands/
-│   ├── palace-guard/          ← brand.md · write.md · hooks.md · levers.md · spanish.md · edits.md · briefs.md · scripts/RP##.md
+│   ├── palace-guard/          ← voice.md · brand.md · write.md · hooks.md · levers.md · spanish.md · edits.md · briefs.md · scripts/RP##.md
 │   └── _template/             ← what "new brand" copies
 ├── speech-scan.py             ← the scanner: `python3 speech-scan.py <draft.txt>`; `--lfs` for a long-form static, `--movie` for a movie
 ├── .claude/                   ← settings.json + hooks/scan-scripts.py: scans every script after each edit
@@ -131,7 +136,8 @@ Status: drafting
 Parent: — · Lever: —
 
 ## Memo
-Why: … · What: … · How: …
+Why: … · What: … · How (the reference being modeled): …
+Pain point (one): … · Core emotion: …
 Avatar: … · Desire: … · Angle: … · Mechanism: … · Authority: …
 Words: … (a new cohort only: its own words, pulled from the sources)
 Route: brand formula | playbook default | <format>

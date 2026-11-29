@@ -1,5 +1,5 @@
 # <Brand> — brand
-> One brand's pocket. Filled on "new brand" from what Reed pastes, gaps asked in one short list. Only true facts here (the ads can dramatize later, CLAUDE.md principle 6). Questions come from `craft/playbook.md` §3. Leave a heading as `?` until it's known.
+> Product facts first; everything below Offer is optional and fills in as briefs teach it (no avatar matrix up front, `craft/ai-method.md` §1). The voice lives in `voice.md`, written by Reed. One brand's pocket. Filled on "new brand" from what Reed pastes, gaps asked in one short list. Only true facts here (the ads can dramatize later, CLAUDE.md principle 6). Questions come from `craft/playbook.md` §3. Leave a heading as `?` until it's known.
 
 ## Product
 - **Physical:** what it is, what it's made of.
