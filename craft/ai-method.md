@@ -1,0 +1,35 @@
+# How we write with AI (Stefan Georgi's method, adopted 2026-11-29)
+> Source: Stefan Georgi, via @notbradyy (2026-11-25). Wired into CLAUDE.md's brief workflow and commands; this file is the reasoning and the prompts. Guidance, not a checklist.
+
+## 1. Less context, better references
+- The model treats everything it's given as important and pulls from it. A 15-page brief lost to **product info plus two reference ads**.
+- So drafting runs on a small set: the brand's `voice.md` (Reed's five sentences), the product facts, and **two or three reference ads** (a winner of ours, or a swipe). The big files (`write.md`, `edits.md`, the principles) are for the **audit pass and lookups**, not for drafting.
+- **Reed writes `voice.md`, never me.** AI-written brand docs look impressive and make every ad sound like the AI that wrote them. Five sentences, his words, including a restraint rule like "no hype, no shouting."
+- **Skip the avatar matrix.** The model already knows the pain points. A new brand needs the product, the voice and references, not a research doc. Getting ads out matters more.
+
+## 2. Model a winner
+"Reference ads are king." The move: **"Here's a reference ad. We're going to model the structure of the script closely, but for our brand."** Always say which reference is being modeled. Structure comes from the reference, voice from `voice.md` and our finished scripts, facts from `brand.md`.
+
+## 3. Outline first
+Before any script: a beat outline, one line per beat (who says it, what happens, what it does for the sale). Reed reviews it and gives notes, then I write. Anything structurally dumb gets caught before there's a script. Then **just the script**: no storyboard, timestamps or production notes unless asked (b-roll stays on request).
+
+## 4. Notes like a copywriter (my self-check, and the notes Reed can give)
+- **Why would she know that?** A 52-year-old mom doesn't know "130 decibels" or "trafficking indicators" unless someone told her; give the line its source (the detective said it, she read it on the box).
+- **How did she find out?** LLMs jump from the emotion straight to the mechanism. Put the discovery in between.
+- **One dominant pain point per ad.** Named in the memo; everything else serves it or goes.
+- **Too stiff?** "It's the same person from the reference ads, same voice, same style."
+- **Messier is Reed's pass, by hand.** AI is bad at breaking grammar well. I don't fake mess with stock fillers; Reed adds rambling and repetition, and those edits get logged like any other.
+
+## 5. The first ad takes the time
+The first ad in a new concept or brand is 15 to 30 minutes of back and forth. After that it's "next one, please." Lessons go into short files only, the essential ones.
+
+## 6. One ad into twenty
+**"Give me 20 more concepts that follow a similar structure. What changes is the spokesperson, the situation, and elements of the story."** Keep the original's core emotion (name it). A few sentences each: the situation, the main characters, what happens. Reed picks; each pick is a new brief with `Parent:` set.
+
+## 7. Thirty hooks
+**"30 hooks. Avoid the generic ones every LLM would give. Make them weirder. 10x more creative and 10x less generic."**
+- Spoken hook only, one sentence each, no text hook, no explanation.
+- Some will be bad; that's the point of thirty. Reed saves the phrasing he likes.
+- **For variations, swap the core noun**, don't ask for "5 more": "a zip tie on her door handle" → "a flyer under her wiper" → "a water bottle on her tire."
+- **Keep the loop open.** LLMs want to tell the whole story in the hook. Great direct response keeps the loop open for an uncomfortably long time: curiosity heavy, completely open-ended.
+- **The hook fits the format.** A talking-head hook isn't a song hook or a Zack D hook.
