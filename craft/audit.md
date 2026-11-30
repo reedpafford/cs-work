@@ -14,6 +14,8 @@ Apostrophes in contractions (`dont`→`don't`, `im`→`I'm`, `Whats`→`What's`)
 **The word rule is a fix, not a flag (Reed, 2026-09-29):** "rape" in any form and "sexually assault" become "assault"/"assaulted" (or "abducted" where the line is about taking her) on the page and get reported; a line that says "killed," "murder" or "killers" is flagged at the top of the fix list with implied options ("we never found her," "she never came home," "the men who took her"), because rewording it changes the line.
 **Never auto-fix:** rewording, restructuring, word choice, anything that changes meaning. Fragments that land an emotion stay. Spoken grammar beats textbook grammar.
 
+**Copywriter notes, before the teardown (`craft/ai-method.md` §4):** for every claim or fact a speaker states, *why would this person know that?* (give it a source in the line, or cut it); for every jump from feeling to mechanism, *how did she find out?*; and is there one dominant pain point, or three competing ones?
+
 ## Layer 2 — The teardown, in this order
 **1. What's working.** Name the lines and the moves. Three to five bullets. Be specific so Reed knows what not to touch.
 
