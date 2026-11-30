@@ -103,6 +103,7 @@ Reed is the writer and the strategist: ideates, writes the front of every script
 | "b-roll" / "b-roll for V1" / "overlay ideas" (on request only) | `craft/formats/broll.md` |
 | "Spanish version" / "translate RP##" | the brand's `spanish.md` (Palace Guard has one) |
 | "BOF version of RP##" / "bottom of funnel" / "SA / product-aware version" | the brand's `levers.md` L4 if it has one, and `craft/playbook.md` §3 Awareness: only behind a PA winner, never a cold open; same persona and face as the winner, a shorter second ask. A new RP brief with `Parent: RP## · Lever: L4 BOF` and `Awareness: SA` (or PDA / MA) |
+| "brainstorm" / "concept like RP##" | no runbook, on purpose: talk it through in chat, Reed's idea first, one pick with the reason, the hard lines only where a beat actually crosses one (Reed, 2026-11-29). Nothing written to a file. **A handoff to another workspace in this repo is the concept and the beats, nothing else**; it already has the rules (Reed: "we know the other rules for scripting") |
 | "model <ref>" / "model this ad" | `craft/ai-method.md` §2: model the reference's structure closely for our brand; outline first, then the script |
 | "20 concepts like RP##" / "more concepts" | `craft/ai-method.md` §6: twenty concepts, same structure and core emotion, new spokesperson, situation and story; a few sentences each |
 | "30 hooks" / "weirder hooks" | `craft/ai-method.md` §7, with the brand's `hooks.md`: spoken only, one sentence, open loop, fit the format; variations swap the core noun |
