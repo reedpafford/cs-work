@@ -18,6 +18,7 @@ Before any script: a beat outline, one line per beat (who says it, what happens,
 - **Why would she know that?** A 52-year-old mom doesn't know "130 decibels" or "trafficking indicators" unless someone told her; give the line its source (the detective said it, she read it on the box).
 - **How did she find out?** LLMs jump from the emotion straight to the mechanism. Put the discovery in between.
 - **One dominant pain point per ad.** Named in the memo; everything else serves it or goes.
+- **The pain point is a thought she already has, not our argument (Reed, RP33 Palace Guard, 2026-12-01).** "She's on her own" was a conclusion she'd have to be walked to; "it's gotten more dangerous out there than anybody's admitting" is one she walks in with, so the ad confirms it instead of building it.
 - **Too stiff?** "It's the same person from the reference ads, same voice, same style."
 - **Messier is Reed's pass, by hand.** AI is bad at breaking grammar well. I don't fake mess with stock fillers; Reed adds rambling and repetition, and those edits get logged like any other.
 
