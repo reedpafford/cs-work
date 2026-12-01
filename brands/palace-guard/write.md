@@ -1,5 +1,5 @@
 # RUNBOOK — Write
-> The WHAT. CLAUDE.md is how we say it; this file is what we say, and the what is winning messaging: **words that, shown to our buyer, make them buy.** Every line in this file has to change a decision while we write. If it doesn't, it comes out.
+> The WHAT. `craft/principles.md` and `craft-notes.md` are how we say it; this file is what we say, and the what is winning messaging: **words that, shown to our buyer, make them buy.** Every line in this file has to change a decision while we write. If it doesn't, it comes out.
 > Reed writes the copy. I pull from what has already won, adapt it to the new brief, and build off what he wrote. I do not invent, assume, or go off this file. The market rewrites this file; theory doesn't. Dated entries only. Last updated 2026-09-11.
 
 > 🚨 Before any write: fetch the current page. Reed's manual edits override my plan. If a line I meant to change was edited by him, ask first.
@@ -32,7 +32,7 @@
 **Where to pull from:** no fixed source yet, because we don't know which block is most effective. Until the account says, pull from the most recent two or three finalized RP briefs, prefer the one in the same persona, and say which one you used.
 
 ## 3. Winning-messaging inventory (grows with every brief; each entry names its brief)
-> **Word rule (Reed, 2026-09-29, CLAUDE.md principle 8):** lines below that say "rape," "gang raped," "sexually assault," "killed" or "murder" were written before the rejections. Reuse them only reworded: "assaulted," and death implied. The scanner fails the old words.
+> **Word rule (Reed, 2026-09-29, `craft/principles.md` principle 8):** lines below that say "rape," "gang raped," "sexually assault," "killed" or "murder" were written before the rejections. Reuse them only reworded: "assaulted," and death implied. The scanner fails the old words.
 **Lead, right after the hook (Reed, JC30 and JC31).** "If you have a daughter, or a granddaughter, give me a couple minutes, because this video could save her life." (JC30) · "If you have a daughter, or a granddaughter, this video could save her life, please watch to the end." (JC31). He wrote it twice: route to the buyer and her granddaughter, promise the outcome for her girl, ask for the whole video. JC38 (Reed, 2026-09-22): "Moms, I know you're busy, but this video could save your daughter's life," and "Stay alert, moms," in the warning hook; the address is "moms" on all three variations, a test against "parents" (the Angle stays Parents).
 **The turn.** "He was the safe choice." (JC19) · "That's not bad luck, ma'am. That's the whole plan." (JC19 draft) · "Every parent I ever called thought the dangerous part was later." (JC18 concept)
 **The freeze, in story form (shown against a trait the story set up).** "I'm not a shy person, but I don't know what it was, I just couldn't make myself yell at this man. It's like I just froze up. But I could pull a pin." (JC30, Reed) · "And my daughter, who is the loudest one at dinner, could not move. She opened her mouth to scream and nothing came out." (JC31, Reed) · the trait it breaks: "she broke her brother's nose because he grabbed her arm. She's the feisty one." (JC31, Reed; JC19 had the same beat at twelve).
@@ -154,7 +154,7 @@
 - **"Pull the product block"** → most recent finalized brief in the same persona, verbatim, pronouns and register adapted, diff bolded, source named.
 - **"Give me lines for this beat"** → two or three, each labeled with what it's built from. Never one unlabeled line.
 - **"What's missing from the winners?"** → section three checked against the draft, in the audit's beat-bank step.
-- **"Make this more natural / simpler"** → CLAUDE.md principles, applied to that line, result in chat.
+- **"Make this more natural / simpler"** → `craft/principles.md`, applied to that line, result in chat.
 - **"Paste the script" / handing a draft back** → in chat, always in this order (Reed, RP20, 2026-11-19, "how we always do"): V1 hook and plate, V2 hook and plate, V3 hook and plate, then the shared body once. Never the file's V1-with-body-then-V2-V3 layout.
 
 ## 7. Rules of this file

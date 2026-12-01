@@ -5,7 +5,8 @@
 > 🚨 Before any write: re-read the script file in `brands/<brand>/scripts/`. Reed's manual edits override my plan. If a line I meant to change was edited by Reed, ask first.
 
 ## Before reading a line
-1. **Re-read the script file** (or the draft Reed pasted). Never audit a prior turn's copy. `git diff brands/` shows what Reed changed since; log those first (CLAUDE.md principle 9).
+0. **This is the audit set** (CLAUDE.md, the context rule): open `craft/principles.md`, and the brand's `craft-notes.md` if it has one. If the script models a reference, run the side-by-side reference check before anything below. Examples in this file come from past briefs; they show the kind of problem, never lines to add.
+1. **Re-read the script file** (or the draft Reed pasted). Never audit a prior turn's copy. `git diff brands/` shows what Reed changed since; log those first (CLAUDE.md, Learning from Reed's edits).
 2. **Load:** the persona register (the brand's `brand.md`), `write.md` for the buyer, the offer and the beat bank, the newest product block for this persona (the brand's `brand.md` names it; the brief itself is in `briefs.md`), the swipe if this is a transposition.
 3. **Name the goal in one sentence:** what must the BUYER (the mother, not the daughter) believe and feel to buy this?
 

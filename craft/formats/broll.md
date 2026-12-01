@@ -1,6 +1,6 @@
 # RUNBOOK — B-roll
 > Trigger: "b-roll" · "b-roll for V1" · "overlay ideas" · "what goes on screen here." On request only, never unasked. Output: a `### B-roll` section under the variation's `### Script` in the file; anything I'm unsure of is asked in chat.
-> **DRAFT (2026-11-08).** Built from the principles in CLAUDE.md. Reed's edits to B-roll sections rewrite this file (principle 9).
+> **DRAFT (2026-11-08).** Built from `craft/principles.md`. Reed's edits to B-roll sections rewrite this file (principle 9).
 
 ## The shape
 ```
