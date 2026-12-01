@@ -9,6 +9,7 @@
 
 ## 2. Model a winner
 "Reference ads are king." The move: **"Here's a reference ad. We're going to model the structure of the script closely, but for our brand."** Always say which reference is being modeled. Structure comes from the reference, voice from `voice.md` and our finished scripts, facts from `brand.md`.
+- **Model what each beat is, not just its slot (Reed, RP33 Palace Guard, 2026-12-01).** The reference's "signs" were deliberate moves by the people in charge, each one news in a sentence plus what it means, all pointing at one conclusion; ours came out as past stories filling numbered slots and read choppy. When a reference has a list, each item has to be the same kind of thing its items are.
 
 ## 3. Outline first
 Before any script: a beat outline, one line per beat (who says it, what happens, what it does for the sale). Reed reviews it and gives notes, then I write. Anything structurally dumb gets caught before there's a script. Then **just the script**: no storyboard, timestamps or production notes unless asked (b-roll stays on request).
