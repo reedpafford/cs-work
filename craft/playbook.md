@@ -2,7 +2,7 @@
 
 Distilled from the Evolve copywriting course and its Origins program (paid social ads for DTC/e-com brands). Rules first, with short examples. All results quoted are as the instructors reported them, not independently verified.
 
-> **House override (Reed, 2026-11-12):** where this playbook's ethics are stricter than the house line (CLAUDE.md principle 6: the moral line is the value exchange), the house line wins. Dramatized stories, invented personas, fabricated-but-harmless stats, fake scarcity and strong fear are allowed when the buyer has the problem and the product delivers the outcome promised. What's still out: anything that gets someone hurt if believed, a capability the product can't deliver when it matters, a worded hundred-percent guarantee, a checkable false claim about a real person or institution, and anything that breaks the platform's rules (principle 8). This widens what's allowed; it doesn't make fear the default. Positive, desire-led and agree-first approaches in this playbook stay first-class. Lines below marked *(house)* are edited to match.
+> **House override (Reed, 2026-11-12):** where this playbook's ethics are stricter than the house line (`craft/principles.md` principle 6: the moral line is the value exchange), the house line wins. Dramatized stories, invented personas, fabricated-but-harmless stats, fake scarcity and strong fear are allowed when the buyer has the problem and the product delivers the outcome promised. What's still out: anything that gets someone hurt if believed, a capability the product can't deliver when it matters, a worded hundred-percent guarantee, a checkable false claim about a real person or institution, and anything that breaks the platform's rules (principle 8). This widens what's allowed; it doesn't make fear the default. Positive, desire-led and agree-first approaches in this playbook stay first-class. Lines below marked *(house)* are edited to match.
 
 ---
 
@@ -421,7 +421,7 @@ Chunk a winning hook up to its emotional mechanic: "I think I just got scammed" 
 
 ## 12. Ethics and compliance *(house)*
 
-The house line replaces this course's section (CLAUDE.md principle 6, Reed 2026-11-12).
+The house line replaces this course's section (`craft/principles.md` principle 6, Reed 2026-11-12).
 - **The moral line is the value exchange, not the persuasion.** If she has the problem, the product solves it, and the outcome promised is one it delivers, then what gets her to buy is fair: dramatized mechanisms and stories, invented personas, fabricated-but-harmless stats, fake scarcity, absolutes, strong fear.
 - **Out, always:** anything that would get someone hurt if they believed it; a capability the product can't deliver when it matters; a worded hundred-percent guarantee; a checkable false claim about a real person or institution; a mechanism the product doesn't have.
 - **Platform rules are a separate axis** (principle 8): the word rule, the image rule, and each brand's own landmines in its `brand.md`. Say a platform risk once, labeled, and it's Reed's call.

@@ -1,5 +1,5 @@
 # Jupi Hydration — brand
-> One brand's pocket. Source of truth: `primer-1.md` (Reed's Primer 1, 2026-11-23); where this file and the primer disagree, the primer wins. Only true facts here (the ads can dramatize later, CLAUDE.md principle 6, narrowed below for health). Leave a heading as `?` until it's known.
+> One brand's pocket. Source of truth: `primer-1.md` (Reed's Primer 1, 2026-11-23); where this file and the primer disagree, the primer wins. Only true facts here (the ads can dramatize later, `craft/principles.md` principle 6, narrowed below for health). Leave a heading as `?` until it's known.
 
 **Briefs are `JRP##`** (Reed, 2026-11-23), their own series, never `RP##`.
 
@@ -77,7 +77,7 @@ Others built per avatar (the primer's Primer 2 is one chat per avatar; here, one
 - **Health language:** Jupi *supports* digestion, bloating relief, immunity, energy and hydration (the label's word, the brand's word). No cures, no treats, no named disease it fixes.
 - **Numbers:** the symptom library is directional, not statistics. A specific health number in a script gets sourced first. This is stricter than the house principle 6 and holds for this brand.
 - **Never invent an ingredient.**
-- The house word and image rules (CLAUDE.md principle 8) still hold. No before/after imagery (a waistline or jeans shot that reads as before/after is the same landmine).
+- The house word and image rules (`craft/principles.md` principle 8) still hold. No before/after imagery (a waistline or jeans shot that reads as before/after is the same landmine).
 - **Not flagged (Reed, 2026-11-23):** affiliate disclosure and Meta's personal-attributes rule; organic posts.
 - **The product has to really solve what the script sets up**; commenters and Amazon reviewers call it out when it doesn't (`organic.md`).
 

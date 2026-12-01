@@ -1,6 +1,6 @@
 # song.md — song ads (draft until Reed runs one)
 
-A song ad is a normal spoken script that gets sung. No rhyme, no chorus, no meter. Reed (2026-11-09): "Don't think too much about it being a song." Everything in CLAUDE.md still holds: the word rule, the persona's register, the regret beat, the share CTA, "Don't wait." What's different is how the story gets told, and that comes from the winners below.
+A song ad is a normal spoken script that gets sung. No rhyme, no chorus, no meter. Reed (2026-11-09): "Don't think too much about it being a song." The hard lines in CLAUDE.md and `craft/principles.md` still hold: the word rule, the persona's register, the regret beat, the share CTA, "Don't wait." What's different is how the story gets told, and that comes from the winners below.
 
 **Source:** 12 competitor song ads Reed shared on 2026-11-09 (supplements, mushroom coffee, a dog probiotic), all 3D animated with word-by-word captions, 2 to 9 minutes long. Transcripts are in `archive/song-ads/`. Whisper mangles some sung words, but the structure reads clean. The strongest: 02 (oregano, husband sends photos to his ex-wife; it ran in two cuts), 05 (cowboy brother narrates), 08 (sister from Okinawa), 09 to 11 (the dog sings to its owner).
 

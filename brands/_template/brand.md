@@ -1,5 +1,5 @@
 # <Brand> — brand
-> Product facts first; everything below Offer is optional and fills in as briefs teach it (no avatar matrix up front, `craft/ai-method.md` §1). The voice lives in `voice.md`, written by Reed. One brand's pocket. Filled on "new brand" from what Reed pastes, gaps asked in one short list. Only true facts here (the ads can dramatize later, CLAUDE.md principle 6). Questions come from `craft/playbook.md` §3. Leave a heading as `?` until it's known.
+> Optional, and never drafting input: product facts go in `product.md`. This file is the deeper notes; everything below Offer is optional and fills in as briefs teach it (no avatar matrix up front, `craft/ai-method.md` §1). The voice lives in `voice.md`, written by Reed. One brand's pocket. Filled on "new brand" from what Reed pastes, gaps asked in one short list. Only true facts here (the ads can dramatize later, `craft/principles.md` principle 6). Questions come from `craft/playbook.md` §3. Leave a heading as `?` until it's known.
 
 ## Product
 - **Physical:** what it is, what it's made of.
@@ -36,7 +36,7 @@ Credentials, founder, research, experience, borrowed, visual.
 Who speaks in the ads, and each one's register: three words they'd say, one they never would.
 
 ## Compliance
-Platform landmines for this brand beyond the house word and image rules (CLAUDE.md principle 8): claims, words, images.
+Platform landmines for this brand beyond the house word and image rules (`craft/principles.md` principle 8): claims, words, images.
 
 ## Brand formula
 `?` until a brief wins. Then: the structure that won, its brief, and what it proves.
