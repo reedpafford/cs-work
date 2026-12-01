@@ -33,3 +33,4 @@ The first ad in a new concept or brand is 15 to 30 minutes of back and forth. Af
 - **For variations, swap the core noun**, don't ask for "5 more": "a zip tie on her door handle" → "a flyer under her wiper" → "a water bottle on her tire."
 - **Keep the loop open.** LLMs want to tell the whole story in the hook. Great direct response keeps the loop open for an uncomfortably long time: curiosity heavy, completely open-ended.
 - **The hook fits the format.** A talking-head hook isn't a song hook or a Zack D hook.
+- **An "everyone asks me" hook asks the viewer's own question** (Reed, Palace Guard RP34, 2026-12-01). The question has to be one she already carries, worded the way she'd ask it, so she watches for her answer; a question only the speaker could care about ("what should I get her") is dead.
