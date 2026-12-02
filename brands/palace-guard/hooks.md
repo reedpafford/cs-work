@@ -45,6 +45,8 @@ Thirty of his hooks across the ten most recent briefs. What every one of them ha
 4. **Not spoil the turn.** The freeze, the red-zone name, the alarm never appear in the hook, and neither does the method (JC30: of twelve hooks, every one that gave away "he was waiting for you to unlock the car" was passed over; the picks all kept it for the body). The hook promises; the body pays.
 5. **Read as this persona's first sentence**, spoken. Same first principles as every line. Never a filler or a stumble in the hook. A turn word before the flip ("Well, that's exactly what happened…") is Reed's and stays (JC20, written twice).
 
+- **A narration of a scene ad says out loud what the scene showed (Reed, RP35, 2026-12-01: "hooks need to be more direct").** The movie's hook is shown (a girl alone in a dark lot, a man using her dad's name); the narrator's first line has to name the fear and confirm the belief she already holds, then the event. His pick: "Every parent's worst fear is their daughter walking to her car alone after a game. Friday night, a predator walked up to mine and told her I sent him."
+
 ## The hook is a qualifying tool (Reed, 2026-09-14)
 The hook picks who stays. Every beat after it has to match the cohort it picked: a hook about girls twelve to twenty-four gets no college red-zone clock; a college hook gets no middle-school beat. When a body beat doesn't fit the hook's audience, the beat is wrong, not the hook. (JC22: I proposed a red-zone clock under a twelve-to-twenty-four hook; wrong cohort.)
 An open loop may close on the very next line. "Want to know the number one reason? Because…" keeps the viewer; the question does the work, the answer doesn't spend it (Reed, JC22).
