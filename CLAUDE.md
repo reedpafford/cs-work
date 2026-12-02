@@ -36,9 +36,13 @@ Never read `briefs.md`, `edits.md` or another brand's folder while drafting, and
 5. **Draft from the drafting set.** Reed writes the front, or I draft from the approved outline when he asks.
 6. **I audit my own draft before Reed sees it, and say so.** Three passes, every draft and every revision; the scanner passing is not an audit (Reed, RP31: "are you following the scripting guide we established?").
    - **Reference check, side by side:** against the ad being modeled, beat for beat. Does each beat do what the reference's beat does (the news in the hook, how it escalates, a concrete event in each point, the narrator's distance)? Does it carry the same fear, desire or urgency? Fix where it doesn't.
-   - **Read-through as the buyer, the whole script top to bottom:** every loop opened and where it closes, every question she'd ask and where it's answered, the beliefs confirmed; then contradictions, lines that don't mean anything, the same point twice, vague claims (Reed, RP35: "see what loops are opened and closing… and audit your own script").
+   - **The viewer pass** (`craft/audit.md`, the viewer pass; Reed, 2026-12-02), the whole script top to bottom through her eyes:
+     - **Cold read:** where she'd scroll and why, what she believes and feels at each point, every loop opened and where it closes, every question she'd ask and where it's answered (Reed, RP35: "see what loops are opened and closing… and audit your own script"). On the first full draft a fresh subagent does this read, given only the script and who the viewer is.
+     - **Belief-shift chain:** each belief she needs, in order, and whether its beat is shown, told, weak, missing or out of order.
+     - **Product timing:** the line the product first appears on, and whether she's ready for it there (she believes it, she's felt it, she's wondering how to prevent it) or it's early.
+     - Then the plain read: contradictions, lines that don't mean anything, the same point twice, vague claims.
    - **Voice pass:** now the audit set comes in. `craft/audit.md`, `craft/principles.md`, and the copywriter notes (`craft/ai-method.md` §4: why would this person know that, how did they find out, one pain point).
-   The draft goes to Reed with one line on top: what the reference check changed.
+   The draft goes to Reed with a few lines on top: what the reference check changed, where she'd scroll, the weakest link in the chain, and the line the product first appears on.
 7. **Reed's notes and hand pass.** Reed makes it messier by hand; I don't fake that with stock fillers. Each edit is a lesson (below).
 8. **"final."** The git steps at the bottom.
 **After the first ad in a concept lands, it's "next one, please"**: "20 concepts like RP##," "30 hooks," "model <ref>" (commands below). The first ad takes the back and forth; the next ones shouldn't.
