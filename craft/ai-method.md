@@ -9,6 +9,7 @@
 
 ## 2. Model a winner
 "Reference ads are king." The move: **"Here's a reference ad. We're going to model the structure of the script closely, but for our brand."** Always say which reference is being modeled. Structure comes from the reference, voice from `voice.md` and our finished scripts, facts from `brand.md`.
+- **Model what each beat is, not just its slot (Reed, RP33 Palace Guard, 2026-12-01).** A conspiracy reference runs secret → why → how you get in on it: the hook is what they're quietly doing, the numbered signs are evidence of the threat that explains why (one short news line and one line on what it means, each pointing at the same conclusion), and the product is the viewer doing what the insiders did. Our first pass made the signs past stories, the second made them a list of laws that read like enforcement; both lost the loop. When a reference has a list, each item has to be the same kind of thing its items are, said in short sentences. A sign is the fact as it stands on paper (the ruling, the law, what it now allows), never the story behind it: told as a case, it reads like a personal story and stops making her feel she has to fend for herself (Reed, RP33, said twice). **Rule (said twice on RP33):** the product's category gets named once, at the insiders' reveal; every other beat is the danger and what the people in charge did about it, so the viewer arrives at the product asking "then what can I do?"
 
 ## 3. Outline first
 Before any script: a beat outline, one line per beat (who says it, what happens, what it does for the sale). Reed reviews it and gives notes, then I write. Anything structurally dumb gets caught before there's a script. Then **just the script**: no storyboard, timestamps or production notes unless asked (b-roll stays on request).
@@ -17,6 +18,7 @@ Before any script: a beat outline, one line per beat (who says it, what happens,
 - **Why would she know that?** A 52-year-old mom doesn't know "130 decibels" or "trafficking indicators" unless someone told her; give the line its source (the detective said it, she read it on the box).
 - **How did she find out?** LLMs jump from the emotion straight to the mechanism. Put the discovery in between.
 - **One dominant pain point per ad.** Named in the memo; everything else serves it or goes.
+- **The pain point is a thought she already has, not our argument (Reed, RP33 Palace Guard, 2026-12-01).** "She's on her own" was a conclusion she'd have to be walked to; "it's gotten more dangerous out there than anybody's admitting" is one she walks in with, so the ad confirms it instead of building it. Then it's threaded: each sign's reading, the scene and the close each confirm that same thought again ("when you were her age…"), the way the reference's every sign confirmed "something is coming."
 - **Too stiff?** "It's the same person from the reference ads, same voice, same style."
 - **Messier is Reed's pass, by hand.** AI is bad at breaking grammar well. I don't fake mess with stock fillers; Reed adds rambling and repetition, and those edits get logged like any other.
 
