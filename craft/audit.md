@@ -8,7 +8,7 @@
 0. **This is the audit set** (CLAUDE.md, the context rule): open `craft/principles.md`, and the brand's `craft-notes.md` if it has one. If the script models a reference, run the side-by-side reference check before anything below. Examples in this file come from past briefs; they show the kind of problem, never lines to add.
 1. **Re-read the script file** (or the draft Reed pasted). Never audit a prior turn's copy. `git diff brands/` shows what Reed changed since; log those first (CLAUDE.md, Learning from Reed's edits).
 2. **Load:** the persona register (the brand's `brand.md`), `write.md` for the buyer, the offer and the beat bank, the newest product block for this persona (the brand's `brand.md` names it; the brief itself is in `briefs.md`), the swipe if this is a transposition.
-3. **Name the goal in one sentence:** what must the BUYER (the mother, not the daughter) believe and feel to buy this?
+3. **Name the goal in one sentence:** what must the BUYER (the person who pays, not the person who uses it) believe and feel to buy this?
 
 ## Layer 1 — Auto-fix on the page, then report (no permission needed)
 Apostrophes in contractions (`dont`→`don't`, `im`→`I'm`, `Whats`→`What's`) · homophones · missing articles · mid-sentence capitals (`Bout Eighteen`→`bout eighteen`) · terminal punctuation · obvious typos (`image`→`imagine`) · `$`, `%`, `/` in the Script → spelled out (digits themselves are fine, Reed 2026-09-21) · ALL-CAPS emphasis → lowercase · any `[tag]` → removed · name consistency (`Abby`/`Emma`) · two characters whose names sound alike in a spoken script (Katie/Ellie, JC34) → flag, Reed picks the new one.
@@ -17,10 +17,39 @@ Apostrophes in contractions (`dont`→`don't`, `im`→`I'm`, `Whats`→`What's`)
 
 **Copywriter notes, before the teardown (`craft/ai-method.md` §4):** for every claim or fact a speaker states, *why would this person know that?* (give it a source in the line, or cut it); for every jump from feeling to mechanism, *how did she find out?*; and is there one dominant pain point, or three competing ones?
 
+## The viewer pass — on every draft, before anything else (Reed, 2026-12-02)
+Three checks, in this order. They run in my self-audit on every draft and revision (CLAUDE.md, the writing system, step 6) and open every "audit." The question behind all three is principle 0: the only thing that exists is the belief shift.
+
+**A. The cold read: the script through the viewer's eyes.** She is scrolling. She has never heard of the brand, hasn't read the memo, and doesn't know where this is going. Read it once, top to bottom, at speaking pace, as her, and write down only what she'd experience:
+- **Where she'd scroll,** by line, and why: bored, lost, "this is an ad," "this isn't about me," doesn't believe it.
+- **What she believes and feels** after the hook, at the midpoint, and right before the product.
+- **What she can't picture,** and any question the script raised and never answered.
+- **When she realizes something is being sold,** and whether she's still with it at that moment.
+*On the first full draft and on any "audit," a fresh subagent does this read when one is available: give it the script text and one line on who the viewer is, nothing else (no memo, no brand files, no outline), and ask for the four things above. I wrote the script, so I can't read it cold; a reader that knows the plan confirms the plan. On small revisions I do the read myself.*
+
+**B. The belief-shift chain.** List, in order, every belief she has to hold for the purchase to make sense, from where she starts to "I need this now." The usual links: this is real → it could happen to mine → what I'm doing now won't stop it → something can → this is the thing → it's worth it today. A brand's own chain is in its files (Palace Guard: `voice.md` line 8 and `write.md`). For each link, name the beat that installs it and mark it:
+| Mark | Means |
+|---|---|
+| shown | she watches it happen, the strongest |
+| told | someone says it; fine for small links, weak for the big ones |
+| weak | the beat is there and doesn't land |
+| missing | the script assumes it |
+| out of order | it arrives before the link it depends on |
+| twice | argued again after the story already proved it: cut the second |
+Also list the exits she'll reach for ("not my kid," "I'd notice," "we already have something for that") and whether each is closed. A chain with a missing or out-of-order link is the top finding, above any line edit.
+
+**C. Product timing: is it shown too early?** Mark the line where the product is first named or shown, then check what's in place at that line:
+1. She believes the problem is real and hers (the first links of B are shown, not just told).
+2. She has felt it: the emotion had room to land before anyone offers a way out.
+3. She has wondered how it could have been prevented. The product answers a question she's already asking; it never arrives as an announcement.
+If any of the three is missing at that line, the product is early: say which, and where the reveal should move (Reed, twice: "We reveal the product as the solution too fast. It needs to hammer home the emotions she feels… Then she wonders how she could have fixed/prevented it. Then product intro."). A tease that opens a loop without naming or showing the product ("there's one thing… I'll show you in a minute") is not a reveal and is fine early. Check the other side too: once she's ready, does the script get to the product and sell it properly, or does it stall, or rush the offer?
+
+**Report shape:** one line each on top of any draft I hand over (where she'd scroll · the weakest link · the product's first line and whether she's ready), and the full tables only on "audit."
+
 ## Layer 2 — The teardown, in this order
 **1. What's working.** Name the lines and the moves. Three to five bullets. Be specific so Reed knows what not to touch.
 
-**2. Belief-shift chain.** *In a story vehicle, add a column: shown in the scene, or told after it. Any belief marked both is a restatement and the told line gets cut (JC28 detective scene, JC30 back half).*  Table: belief walking in → the beat that kills it → status (done / weak / missing). Include the exits the viewer wants: "not my daughter's school," "mine would fight back," "she has pepper spray," "someone would hear," "she'd tell me," "I'll do it eventually." Mark where the product appears; it must come after the last belief falls. Flag any belief that's argued twice or explained after the story already proved it.
+**2. Belief-shift chain.** The table from the viewer pass (B), in full, with the product-timing result (C) under it. *In a story vehicle, add a column: shown in the scene, or told after it. Any belief marked both is a restatement and the told line gets cut.* Flag any belief that's argued twice or explained after the story already proved it.
 
 **3. Gaps, contradictions, fallacies.** In a story vehicle, run write.md §5's story-vehicle pre-flight first; each of its ten items is a finding if it fails.  Sequence errors (froze, then reached for the spray). Facts that changed mid-script (name, date, who said the line). Claims the BODY makes and doesn't pay off (a hook may overpromise; that is never a finding, Reed JC30). A callback pointing at a line that was cut (the brochure on the fridge). Whose mouth a line is in when the speaker shifts. Meta leaks ("the swipe," "the original version"). **Story logic (RP35, 2026-12-02):** the logistics hold up (who drove whom); an expert line comes from someone whose job would know it, not a bystander; a narrator never asks about a product he bought; every number in the offer has a reason in the story (why five).
 
@@ -34,7 +63,7 @@ Apostrophes in contractions (`dont`→`don't`, `im`→`I'm`, `Whats`→`What's`)
 - **Visual.** Abstraction → an object or an action. The object has to be one the buyer already owns the picture of: a ref, a bus stop, a juice box, a mop bucket. A hobby's or a job's jargon ("anchors the relay," JC37; "clinicals," JC38) is specific and invisible at the same time. Sixth-grade language unless we know for a fact most mothers understand the word (Reed, 2026-09-22). Run every noun in the setup through it. "Loud" → "an ambulance siren in her pocket." "Volume" → the nurse not looking up from her clipboard. Test each claim: can I picture it?
 - **Mannerism.** Would THIS persona say it out loud? Product-page words in a mom's mouth ("non-violent," "deliberate"). Formal constructions ("cannot"). Too-perfect triads. Then what speech has that writing doesn't: a restart, an aside, an admission (no um / uh / like fillers unless Reed asks, 2026-11-17). Persona sheet governs: the male detective says "look," "here's the thing," "god"; the female detective says "I'll be honest with you," "my girls," and since JC20 also "here's the thing," "look," "god"; the mom and the female detective are allowed to be unpolished.
 
-**6. Speech pass.** Fragment runs of three or more → joined; a pair is reported, never fixed (the scanner notes a pair and hard-fails only at three, changed 2026-09-15 after it blocked Reed's intentional "He can't work around that. He leaves."). Same sentence shape three times → varied. Marketing vocabulary → cut. Humanity budget: fillers 4–8 spread through the script (um, like, and; Reed 2026-10-16), never in the hook or the product facts; stumbles ≤1 per script unless the persona is deliberately unpolished (JC19 mom; JC20 female detective, Reed's call); over budget → say so once, then respect Reed's call. Hook ends on a sentence boundary; first body line works after every hook. Word count ÷ 190, stated as information only. Length is never a finding: a video isn't too long, it's too boring (Reed, 2026-09-14). If a stretch drags, name the stretch and make it atomic; never propose cuts for runtime.
+**6. Speech pass.** Fragment runs of three or more → joined; a pair is reported, never fixed (the scanner notes a pair and hard-fails only at three, changed 2026-09-15 after it blocked Reed's intentional "He can't work around that. He leaves."). Same sentence shape three times → varied. Marketing vocabulary → cut. Fillers (um, uh, like): none unless Reed asked for them (2026-11-17), and never in the hook or the product facts; stumbles ≤1 per script unless the persona is deliberately unpolished (JC19 mom; JC20 female detective, Reed's call); over budget → say so once, then respect Reed's call. Hook ends on a sentence boundary; first body line works after every hook. Word count ÷ 190, stated as information only. Length is never a finding: a video isn't too long, it's too boring (Reed, 2026-09-14). If a stretch drags, name the stretch and make it atomic; never propose cuts for runtime.
 
 **7. Premortem.** Assume it flopped. Rank the kill reasons (never "length"; a boring stretch, named, instead): hook didn't stop the right person · weakest link in the chain · awareness mismatch in the opening · mechanism disbelief · Meta rejection (image is what gets rejected, not script; absolutes are allowed and "rape" cleared spoken and on the plate on JC39, 2026-09-23; the only copy rule is no taboo word in the Primary Text) · persona saturation. Cheapest hedge for each.
 
