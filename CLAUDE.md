@@ -21,7 +21,7 @@ Reed is the writer and the strategist: the idea, the judgment calls, and the las
 **The context rule: draft from a small set, audit with the rest.** The model treats everything it reads as important and pulls from it, so what I read before writing is deliberately little.
 | | Read in full | For |
 |---|---|---|
-| **Drafting set** | the brand's `voice.md` (Reed's words, a few lines) · its `product.md` (facts and offer) · **two or three references named in the memo**: the ad being modeled, plus our closest finished script for the voice · the format file, if the route is a format | writing the outline and the draft |
+| **Drafting set** | the brand's `voice.md` (Reed's words, a few lines) · its `product.md` (facts and offer) · **the reference named in the memo** (the ad being modeled), never one of our own past scripts as a source (Reed, RP36, 2026-12-02: "dont use rp anything as a source, use your brain") · the format file, if the route is a format | writing the outline and the draft |
 | **Audit set** | `craft/principles.md` · `craft/audit.md` · the brand's `craft-notes.md`, `write.md`, `hooks.md`, recent `edits.md` | checking a draft that already exists, and lookups (a product block, an offer line) |
 Never read `briefs.md`, `edits.md` or another brand's folder while drafting, and never grep a topic as a substitute for reading the references.
 
@@ -116,7 +116,7 @@ Parent: — · Lever: —
 
 ## Memo
 Why: … · What: …
-Reference: <the ad being modeled> · Voice from: <our closest finished script>
+Reference: <the ad being modeled, or Reed's beats> · Voice from: voice.md
 Pain point (one): … · Core emotion: …
 Route: model a reference | brand formula | <format> | playbook default
 Words: … (a new cohort only)
