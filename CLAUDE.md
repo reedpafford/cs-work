@@ -36,7 +36,7 @@ Never read `briefs.md`, `edits.md` or another brand's folder while drafting, and
 5. **Draft from the drafting set.** Reed writes the front, or I draft from the approved outline when he asks.
 6. **I audit my own draft before Reed sees it, and say so.** Three passes, every draft and every revision; the scanner passing is not an audit (Reed, RP31: "are you following the scripting guide we established?").
    - **Reference check, side by side:** against the ad being modeled, beat for beat. Does each beat do what the reference's beat does (the news in the hook, how it escalates, a concrete event in each point, the narrator's distance)? Does it carry the same fear, desire or urgency? Fix where it doesn't.
-   - **Read-through as the buyer:** contradictions, lines that don't mean anything, the same point twice, vague claims.
+   - **Read-through as the buyer, the whole script top to bottom:** every loop opened and where it closes, every question she'd ask and where it's answered, the beliefs confirmed; then contradictions, lines that don't mean anything, the same point twice, vague claims (Reed, RP35: "see what loops are opened and closing… and audit your own script").
    - **Voice pass:** now the audit set comes in. `craft/audit.md`, `craft/principles.md`, and the copywriter notes (`craft/ai-method.md` §4: why would this person know that, how did they find out, one pain point).
    The draft goes to Reed with one line on top: what the reference check changed.
 7. **Reed's notes and hand pass.** Reed makes it messier by hand; I don't fake that with stock fillers. Each edit is a lesson (below).
