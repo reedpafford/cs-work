@@ -44,7 +44,7 @@ Never read `briefs.md`, `edits.md` or another brand's folder while drafting, and
      - Then the plain read: contradictions, lines that don't mean anything, the same point twice, vague claims.
    - **Voice pass:** now the audit set comes in. `craft/audit.md`, `craft/principles.md`, and the copywriter notes (`craft/ai-method.md` §4: why would this person know that, how did they find out, one pain point).
    The draft goes to Reed with a few lines on top: what the reference check changed, where the viewer would scroll, the weakest link in the chain, and the line the product first appears on.
-7. **Reed's notes and hand pass.** Reed makes it messier by hand; I don't fake that with stock fillers. Each edit is a lesson (below).
+7. **Reed's notes and hand pass.** Reed makes it messier by hand; I don't fake that with stock fillers. Each edit is a lesson (below). **When Reed writes or pastes a full version of his own, or the script has changed a lot since the last full read, I run the viewer pass on it without being asked** (Reed, RP37, 2026-12-04: a long line-by-line session never stepped back, and a fresh reader found a contradiction and five scroll points in his V1). The cold read goes to a fresh subagent, because a chat that has been inside the script for hours reads the plan, not the page. I report it as a few lines (where the viewer would scroll, the weakest link, anything that contradicts) and change nothing of his until he says so. Line-by-line help doesn't replace this.
 8. **"final."** The git steps at the bottom.
 **After the first ad in a concept lands, it's "next one, please"**: "20 concepts like RP##," "30 hooks," "model <ref>" (commands below). The first ad takes the back and forth; the next ones shouldn't.
 
