@@ -12,6 +12,7 @@
 **Rule (Reed, JRP3): in a two-person skit, the buyer opens.** He answers; she's who the viewer sees herself in.
 **Rule (Reed, JRP5, 2026-11-24): don't close the hook's loop in the next line.** "Drinking more water isn't going to give you butter skin" opens a why; answering it straight away ("you're just peeing it out") ends the reason to keep watching. Hold the answer for the body, after the signs.
 **Rule (Reed, JRP5): each version's hook reaches a new audience.** A device like the self test (pinch the back of your hand) is a version on its own, not a line added to another hook. V1 and V2 differ by who they pull in (the "it's your age" woman, the water-bottle carrier, the serum buyer), not by wording.
+**Rule (Reed, JRP7, 2026-12-03): an instruction hook is one object or one move on a spot she finds without thinking.** "Four fingers below your kneecap, just outside your shin bone" was too complicated; the ice cube between the toes, a squeeze of the web of your hand, an ice cube under your ear are the bar.
 
 ## Banked (unused, ready if a version needs a new hook)
 **JRP4, the three-clone hydration comparison (2026-11-24); each runs into the body at "Well, with the packets…"**
