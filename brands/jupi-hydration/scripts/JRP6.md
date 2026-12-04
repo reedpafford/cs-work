@@ -1,6 +1,6 @@
 # JRP6 — The stomach acid test
 Brand: jupi-hydration · Persona: a gut-health woman in her 40s, at her kitchen counter · Awareness: TOF · Format: Talking head (kitchen test)
-Status: drafting
+Status: final
 Parent: — · Lever: —
 
 ## Memo
@@ -38,14 +38,14 @@ Then you start eating less.
 And you still bloat.
 Because it was never the food, and it was never you.
 It's what breaks the food down.
-**So when mine came back low, I stopped cutting out foods and started helping my stomach break them down.**
-**Kiwi and papaya have real digestive enzymes, and they help break down the food your stomach is struggling with, so it doesn't just sit there.**
-**And ginger calms the bloat down.**
-**You could buy all three and blend them every night, but I use an anti-bloat mix that already has the kiwi, the papaya and the ginger in one scoop.**
-**There's no added sugar and no cheap fillers in it, and it's called Jupi Hydration.**
-**I take one scoop in water after dinner, and within a week I could eat a whole plate of pasta and still button my jeans.**
-**It's got over a thousand reviews on Amazon, and they keep saying the same thing, the bloating went down in a few days.**
-**You can find it on Amazon by searching Jupi Hydration, or just tap the link in my profile.**
-**And if you want my full after-dinner routine, comment the word jupi and I'll send it to you.**
+So when mine came back low, I stopped cutting out foods and started helping my stomach break them down.
+Kiwi and papaya have real digestive enzymes, and they help break down the food your stomach is struggling with, so it doesn't just sit there.
+And ginger calms the bloat down.
+You could buy all three and blend them every night, but I use an anti-bloat mix that already has the kiwi, the papaya and the ginger in one scoop.
+There's no added sugar and no cheap fillers in it, and it's called Jupi Hydration.
+I take one scoop in water after dinner, and within a week I could eat a whole plate of pasta and still button my jeans.
+It's got over a thousand ratings on Amazon, and the reviews keep saying the same thing, the bloating went down in a few days.
+You can find it on Amazon by searching Jupi Hydration, or just tap the link in my profile.
+And if you want my full after-dinner routine, comment the word jupi and I'll send it to you.
 Just make sure you're following me first, or my message can't reach you.
 
