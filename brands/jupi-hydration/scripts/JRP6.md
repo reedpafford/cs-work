@@ -10,8 +10,6 @@ Pain point (one): the food sits like a rock and she bloats after every meal, eve
 Route: model a reference
 
 ## V1
-### Text Hook
-The 5-minute stomach acid test
 ### Script
 Your stomach acid is too low, and that's why you bloat after every meal.
 And I'll show you how to check it in five minutes with something that's already in your kitchen.
