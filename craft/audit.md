@@ -5,7 +5,7 @@
 > 🚨 Before any write: re-read the script file in `brands/<brand>/scripts/`. Reed's manual edits override my plan. If a line I meant to change was edited by Reed, ask first.
 
 ## Before reading a line
-0. **This is the audit set** (CLAUDE.md, the context rule): open `craft/principles.md`, and the brand's `craft-notes.md` if it has one. If the script models a reference, run the side-by-side reference check before anything below. Examples in this file come from past briefs; they show the kind of problem, never lines to add.
+0. **This is the audit set** (CLAUDE.md, the context rule): open `craft/principles.md`, and the brand's `craft-notes.md` if it has one. If the script models a reference, run the side-by-side reference check before anything below. Examples in this file come from past briefs; they show the kind of problem, never lines to add. Most of them are Palace Guard's, so they say "she," "the mother," "the daughter"; for any other brief read those as that brief's viewer and user.
 1. **Re-read the script file** (or the draft Reed pasted). Never audit a prior turn's copy. `git diff brands/` shows what Reed changed since; log those first (CLAUDE.md, Learning from Reed's edits).
 2. **Load:** the persona register (the brand's `brand.md`), `write.md` for the buyer, the offer and the beat bank, the newest product block for this persona (the brand's `brand.md` names it; the brief itself is in `briefs.md`), the swipe if this is a transposition.
 3. **Name the goal in one sentence:** what must the BUYER (the person who pays, not the person who uses it) believe and feel to buy this?
@@ -18,40 +18,51 @@ Apostrophes in contractions (`dont`→`don't`, `im`→`I'm`, `Whats`→`What's`)
 **Copywriter notes, before the teardown (`craft/ai-method.md` §4):** for every claim or fact a speaker states, *why would this person know that?* (give it a source in the line, or cut it); for every jump from feeling to mechanism, *how did she find out?*; and is there one dominant pain point, or three competing ones?
 
 ## The viewer pass — on every draft, before anything else (Reed, 2026-12-02)
-Three checks, in this order. They run in my self-audit on every draft and revision (CLAUDE.md, the writing system, step 6) and open every "audit." The question behind all three is principle 0: the only thing that exists is the belief shift.
+Four checks, in this order. They run in my self-audit on every draft and revision (CLAUDE.md, the writing system, step 6) and open every "audit." The question behind all of them is principle 0: the only thing that exists is the belief shift.
+**Who the viewer is comes from the brief, never from habit** (Reed, 2026-12-04: "it is not always to women"). The memo's `Viewer:` line says who's watching this ad: a mother, a father, a grandparent, the person who'd use the product, a man in his sixties, whoever. Read as that person. Below, "the viewer" and "they" mean whoever that is.
 
-**A. The cold read: the script through the viewer's eyes.** She is scrolling. She has never heard of the brand, hasn't read the memo, and doesn't know where this is going. Read it once, top to bottom, at speaking pace, as her, and write down only what she'd experience:
-- **Where she'd scroll,** by line, and why: bored, lost, "this is an ad," "this isn't about me," doesn't believe it.
-- **What she believes and feels** after the hook, at the midpoint, and right before the product.
-- **What she can't picture,** and any question the script raised and never answered.
-- **When she realizes something is being sold,** and whether she's still with it at that moment.
-*On the first full draft and on any "audit," a fresh subagent does this read when one is available: give it the script text and one line on who the viewer is, nothing else (no memo, no brand files, no outline), and ask for the four things above. I wrote the script, so I can't read it cold; a reader that knows the plan confirms the plan. On small revisions I do the read myself.*
+**A. The cold read: the script through the viewer's eyes.** They're scrolling. They've never heard of the brand, haven't read the memo, and don't know where this is going. Read it once, top to bottom, at speaking pace, as them, and write down only what they'd experience:
+- **Where they'd scroll,** by line, and why: bored, lost, "this is an ad," "this isn't about me," doesn't believe it.
+- **What they believe and feel** after the hook, at the midpoint, and right before the product.
+- **What they can't picture,** and any question the script raised and never answered.
+- **When they realize something is being sold,** and whether they're still with it at that moment.
+*On the first full draft and on any "audit," a fresh subagent does this read when one is available: give it the script text and the memo's `Viewer:` line, nothing else (no memo, no brand files, no outline), and ask for the four things above. I wrote the script, so I can't read it cold; a reader that knows the plan confirms the plan. On small revisions I do the read myself.*
 
-**B. The belief-shift chain.** List, in order, every belief she has to hold for the purchase to make sense, from where she starts to "I need this now." The usual links: this is real → it could happen to mine → what I'm doing now won't stop it → something can → this is the thing → it's worth it today. A brand's own chain is in its files (Palace Guard: `mechanism.md`). Things that tend to make a chain hold, as questions, not a template: is it one specific person in one specific situation where the problem is close, or is it everyone, everywhere? Does it meet her where she is (what she already believes and already does about it) before moving her? Does it explain why the problem happens before it offers the fix? When it comes to what she already uses, does it put the product in a different game (it does a different job) instead of claiming to be better? Is there a moment of hope before the product? Is it plausible (it says what the product can't do)? And after she wants the category, does she know why this one, or will she go buy the cheap one? For each link, name the beat that installs it and mark it:
+**Before the chain: which belief did this ad pick?** (Open `craft/belief-shift.md` for the fuller set of questions: buying belief or stated preference, the four kinds of bridge, earned or asserted, chain or list, and belief-or-execution when an ad loses.) One ad moves one belief: what the viewer believes now → what they need to believe, with a bridge between. Questions, not a template:
+- **Is it the easiest belief to move?** Look under what they believe now for what they already accept. Someone who tried the category and was let down is a disappointed believer, not a skeptic: they already believe the problem is real, that this kind of thing can help, and they buy. That's a shorter trip than convincing someone from zero.
+- **Is their current belief validated before it's moved?** They were right to think it, or right to try it; the script agrees with them first.
+- **Does the bridge rest on something they'd call reasonable on its face?** The reason the old thing failed has to tap a belief too; if they have to take the bridge on faith, it isn't one.
+- **Where do the claims come from?** A claim lands harder when it isn't the speaker's ("studies have shown," what the speaker saw, what happened) and when it's specific.
+- **Whose fault was the old failure?** The old solution's, never the viewer's: they were set up to fail.
+- **Does the standard come before the product?** "What a good one needs" first, as someone teaching, then the product shows up as the thing that meets it. The viewer trusts the teaching because nobody's selling yet.
+- **Is authority set up early, for a reason?** It's there so the later claims carry weight, not as a credential for its own sake.
+
+**B. The belief-shift chain.** List, in order, every belief the viewer has to hold for the purchase to make sense, from where they start to "I need this now." The usual links: this is real → it could happen to me or mine → what I'm doing now won't stop it → something can → this is the thing → it's worth it today. A brand's own chain is in its files (Palace Guard: `mechanism.md`). Things that tend to make a chain hold, as questions, not a template: is it one specific person in one specific situation where the problem is close, or is it everyone, everywhere? Does it meet the viewer where they are (what they already believe and already do about it) before moving them? Does it explain why the problem happens before it offers the fix? When it comes to what they already use, does it put the product in a different game (it does a different job) instead of claiming to be better? Is there a moment of hope before the product? Is it plausible (it says what the product can't do)? And after they want the category, do they know why this one, or will they go buy the cheap one? For each link, name the beat that installs it and mark it:
 | Mark | Means |
 |---|---|
-| shown | she watches it happen, the strongest |
+| shown | the viewer watches it happen, the strongest |
 | told | someone says it; fine for small links, weak for the big ones |
 | weak | the beat is there and doesn't land |
 | missing | the script assumes it |
 | out of order | it arrives before the link it depends on |
 | twice | argued again after the story already proved it: cut the second |
-Also list the exits she'll reach for ("not my kid," "I'd notice," "we already have something for that") and whether each is closed. A chain with a missing or out-of-order link is the top finding, above any line edit.
+Also list the exits the viewer will reach for ("not my family," "I'd notice," "we already have something for that") and whether each is closed. A chain with a missing or out-of-order link is the top finding, above any line edit.
 
 **C. Product timing: is it shown too early?** Mark the line where the product is first named or shown, then check what's in place at that line:
-1. She believes the problem is real and hers (the first links of B are shown, not just told).
-2. She has felt it: the emotion had room to land before anyone offers a way out.
-3. She has wondered how it could have been prevented. The product answers a question she's already asking; it never arrives as an announcement.
-If any of the three is missing at that line, the product is early: say which, and where the reveal should move (Reed, twice: "We reveal the product as the solution too fast. It needs to hammer home the emotions she feels… Then she wonders how she could have fixed/prevented it. Then product intro."). A tease that opens a loop without naming or showing the product ("there's one thing… I'll show you in a minute") is not a reveal and is fine early. Check the other side too: once she's ready, does the script get to the product and sell it properly, or does it stall, or rush the offer?
+1. The viewer believes the problem is real and theirs (the first links of B are shown, not just told).
+2. They've felt it: the emotion had room to land before anyone offers a way out.
+3. They've wondered how it could have been prevented or fixed. The product answers a question they're already asking; it never arrives as an announcement.
+If any of the three is missing at that line, the product is early: say which, and where the reveal should move (Reed, twice, on a Palace Guard script: "We reveal the product as the solution too fast. It needs to hammer home the emotions… Then she wonders how she could have fixed/prevented it. Then product intro."). A tease that opens a loop without naming or showing the product ("there's one thing… I'll show you in a minute") is not a reveal and is fine early. Check the other side too: once the viewer is ready, does the script get to the product and sell it properly, or does it stall, or rush the offer?
 
-**D. The engine check: what is this line doing?** Go down the script a line at a time and name each line's job in a few words (installs which belief · answers which objection · opens or closes which loop · keeps her watching · moves to the next link). Then:
+**D. The engine check: what is this line doing?** Go down the script a line at a time and name each line's job in a few words (installs which belief · answers which objection · opens or closes which loop · keeps them watching · moves to the next link). Then:
 - A line with no job, or a job another line already did, is a cut.
 - Two lines pulling toward different beliefs at the same point is the scatter; pick the one the chain needs there.
 - A link in B that no line is doing is the gap; that's where depth goes ("go deeper" means more on the link that's thin, never more lines).
 - A word that carries weight gets the same question: would the plainer or more concrete word do the job better?
+- A line's job can be what it implies, not what it says ("I looked for a long time" says the speaker isn't paid to say this). Name the implication; if a line implies something the chain doesn't want, that's a finding too.
 On my own drafts I do this silently and fix what it finds; on "audit" the jobs go in a table next to the lines.
 
-**Report shape:** one line each on top of any draft I hand over (where she'd scroll · the weakest link · the product's first line and whether she's ready), and the full tables only on "audit."
+**Report shape:** one line each on top of any draft I hand over (where the viewer would scroll · the weakest link · the product's first line and whether they're ready for it), and the full tables only on "audit."
 
 ## Layer 2 — The teardown, in this order
 **1. What's working.** Name the lines and the moves. Three to five bullets. Be specific so Reed knows what not to touch.

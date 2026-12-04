@@ -65,6 +65,7 @@ What the socks script got wrong, so ours don't:
 
 ## Top and middle of funnel
 - Post both. They're nearly the same script. **Top of funnel** (she doesn't know she has the problem) adds a couple of lines at the start that teach her she has it. **Middle of funnel** (she knows) cuts those lines, because she won't sit through being told something she already knows, and a top-of-funnel viewer won't sit through a fix for a problem she doesn't know she has.
+- **A top-of-funnel post modeled on a no-product reference stays no-product (Reed, JRP7, 2026-12-03: "you made it a product script, dont do that, keep it tof").** The swipe's close is the close (there, a follow); no Jupi pitch or Amazon line bolted on.
 - Each post is its own lane to its own audience. Never count on someone seeing one post and then the next.
 
 ## AI tells (Tankas: be different from AI, not better than it)

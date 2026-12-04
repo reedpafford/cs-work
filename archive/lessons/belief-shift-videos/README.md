@@ -1,0 +1,2 @@
+# Belief Shift Module — video transcripts
+Whisper transcripts (2026-12-04) of the seven videos linked at the top of `../belief-shift-module.md`; the eighth, "Selecting the right belief," is `../belief-architecture-bioroot-2026-12.md`. No speaker labels, and brand and ingredient words are mis-heard in places. Reference only; the thinking is distilled in `craft/belief-shift.md`. `learnings-call.txt` is a 78-minute team call, about 40% of it on beliefs and copy.
