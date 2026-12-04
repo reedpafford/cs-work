@@ -5,6 +5,7 @@
 ## Comprehension first (Reed, 2026-09-14): this outranks everything below
 The retention chart is a comprehension chart. She doesn't scroll because it's boring, she scrolls because she can't tell what happened. So a hook says one thing, plainly, in words that put a picture in her head on one listen.
 - **Use the keyword, never a stand-in.** predator · assaulted · police officer / cop · college · freshman · first week · your daughter · break into your house. ❌ "stranger" → ✅ "predator" · ❌ "a badge" → ✅ "a police officer" · ❌ "when it's the cop" → ✅ "a cop assaulted her" · ❌ "found out what that costs" → say what happened.
+- **A trend hook names the category plainly (Reed, RP37, 2026-12-03):** "why are so many grandmothers buying their granddaughters a personal alarm," never an object that hides it ("a keychain"). The category is the keyword; the brand name still never goes in a hook.
 - **Every hook has a knife** in the first sentence or right after it: the shock word or the broken belief. A scene with no contradiction is setup, not a hook.
 - **No poetry.** No riddles, paradoxes, withheld nouns, or clever phrasing. If it needs a second read, it's cut.
 - **Broad over local.** No street names or places only locals know (❌ "King Street"). The named case is fine; the neighborhood isn't.
