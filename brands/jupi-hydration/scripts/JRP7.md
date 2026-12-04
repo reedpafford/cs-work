@@ -1,6 +1,6 @@
 # JRP7 — The ginger trick
 Brand: jupi-hydration · Persona: the wellness explainer, voiceover over an illustrated animation (the reference's narrator) · Awareness: TOF · Format: Animated explainer
-Status: drafting
+Status: final
 Parent: — · Lever: —
 
 ## Memo
