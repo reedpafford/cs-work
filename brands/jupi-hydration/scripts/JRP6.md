@@ -17,7 +17,7 @@ Your stomach acid is too low, and that's why you bloat after every meal.
 And I'll show you how to check it in five minutes with something that's already in your kitchen.
 Everybody tells you you've got too much acid.
 Chew a Tums, take a pill.
-But for a lot of women, it's the other way around.
+But nobody tells you it's usually the other way around.
 After 40, your body starts making less of it.
 You get full after three bites of chicken.
 Your belly's flat in the morning and round by dinner.
@@ -38,7 +38,9 @@ So you cut out bread.
 Then dairy.
 Then you start eating less.
 And you still bloat.
-Because it was never the food, it was what breaks it down.
+Because it was never the food, and it was never you.
+It's what breaks the food down.
+Once I fixed mine, I could eat a whole plate of pasta and still button my jeans.
 Comment the word acid and I'll send you exactly what I did when mine came back low.
 Just make sure you're following me first, or my message can't reach you.
 
