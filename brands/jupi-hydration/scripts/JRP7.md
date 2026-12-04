@@ -17,3 +17,21 @@ Ginger has something in it called gingerol, and it tells your stomach to keep yo
 Food that sits is what turns into gas, so instead of the bloat building up all evening, it goes down. No pills needed.
 I've been teaching this to women for over twenty years, and it's the first thing I show them.
 Follow me for more little tricks like this, because I've got a lot more where that came from.
+
+## V2
+### Script
+Squeeze the web between your thumb and your pointer finger for just ten seconds.
+The drugstore would rather you never found this, because a stomach that settles on its own doesn't need their pills.
+That spot is called Large Intestine 4, and in Chinese medicine it's been used for thousands of years to get a stuck stomach moving.
+That little squeeze is meant to wake your belly up, so the gas starts moving and the bloat after dinner eases off. No pills needed.
+I've been showing this to women for over twenty years, and it's the one they always come back and thank me for.
+Follow me for more little tricks like this, because I've got a lot more where that came from.
+
+## V3
+### Script
+Hold an ice cube on the side of your neck, right under your ear, for just ten seconds.
+The drugstore would rather you never found this, because a stomach that settles on its own doesn't need their pills.
+Right under there is your vagus nerve, and it runs from your brain all the way down to your gut.
+That cold tells it to flip your body into calm mode, and calm mode is the only mode your stomach digests in, so the bloat starts to ease. No pills needed.
+I've been showing this to women for over twenty years, and it's the one they always come back and thank me for.
+Follow me for more little tricks like this, because I've got a lot more where that came from.
