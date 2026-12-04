@@ -1,5 +1,5 @@
 # Palace Guard — reference scripts
-> "Reference ads are king" (`craft/ai-method.md` §2). The memo names two: **the ad being modeled** (a swipe Reed pastes, or one of these) and **the script the voice comes from** (the closest one below). Read the two in full; don't read the rest. Reed marks winners with ★ as the account shows them; until then pick the closest match in format and speaker.
+> "Reference ads are king" (`craft/ai-method.md` §2). The memo names **the ad being modeled**: a swipe Reed pastes, or Reed's own beats. **Our past scripts are not a drafting source** (Reed, RP36, 2026-12-02: "dont use rp anything as a source, use your brain"); the voice comes from `voice.md`. This list is for when Reed asks for one by name ("like RP14," "a BOF version of RP3") and for the audit; then read that one in full and not the rest. Reed marks winners with ★ as the account shows them.
 
 | Shape | Scripts (in `scripts/`) |
 |---|---|
