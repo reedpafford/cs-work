@@ -32,6 +32,6 @@ Follow me for more little tricks like this, because I've got a lot more where th
 Hold an ice cube on the side of your neck, right under your ear, for just ten seconds.
 The drugstore would rather you never found this, because a stomach that settles on its own doesn't need their pills.
 Right under there is your vagus nerve, and it runs from your brain all the way down to your gut.
-That cold tells it to flip your body into calm mode, and calm mode is the only mode your stomach digests in, so the bloat starts to ease. No pills needed.
+That cold tells it to flip your body into calm mode, and calm mode is when your stomach does its digesting, so the bloat starts to ease. No pills needed.
 I've been showing this to women for over twenty years, and it's the one they always come back and thank me for.
 Follow me for more little tricks like this, because I've got a lot more where that came from.
