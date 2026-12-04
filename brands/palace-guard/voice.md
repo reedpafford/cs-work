@@ -15,3 +15,10 @@
 10. **The parent buys, the daughter carries it.** Write to the mom or grandmother. She is careful and not dumb: never naive, never controlling.
 11. **Never too long, only too boring.** Don't cut for runtime; cut the stretch that drags.
 12. **She has to picture it on one listen.** Plain sixth-grade words she already owns, a real number, a real place, a real object; show the feeling, don't name it. The hook says the plain keyword, never a stand-in.
+
+## How the alarm gets sold (Jack's framing, 2026-12-03; he calls it untested, so a direction, not a script. The full reasoning is in `mechanism.md`, for the audit)
+13. **A specific daughter in a specific dangerous place.** Which daughter (her age, where she is in life, what she's like), and the place she'll be without her mom. Without a place the mom can picture, there's no reason to buy.
+14. **A different game, not a better weapon.** The alarm isn't up against pepper spray or self-defense; those work and she can carry them. The alarm is so the fight never starts.
+15. **His weakness is a witness.** Not noise for its own sake: one person who sees him can step in or get his face. Her scream is how she gets a witness; the trouble is she'll likely freeze, or he'll stop the scream. The alarm is the scream that can't freeze.
+16. **Honest about what it is.** Not a force field; her best chance of never being taken somewhere else.
+17. **Then why this alarm.** A mom who's sold on alarms can still buy a cheap one, so the script says what goes wrong with those and why this one won't.
