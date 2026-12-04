@@ -27,7 +27,7 @@ Three checks, in this order. They run in my self-audit on every draft and revisi
 - **When she realizes something is being sold,** and whether she's still with it at that moment.
 *On the first full draft and on any "audit," a fresh subagent does this read when one is available: give it the script text and one line on who the viewer is, nothing else (no memo, no brand files, no outline), and ask for the four things above. I wrote the script, so I can't read it cold; a reader that knows the plan confirms the plan. On small revisions I do the read myself.*
 
-**B. The belief-shift chain.** List, in order, every belief she has to hold for the purchase to make sense, from where she starts to "I need this now." The usual links: this is real → it could happen to mine → what I'm doing now won't stop it → something can → this is the thing → it's worth it today. A brand's own chain is in its files (Palace Guard: `voice.md` line 8 and `write.md`). For each link, name the beat that installs it and mark it:
+**B. The belief-shift chain.** List, in order, every belief she has to hold for the purchase to make sense, from where she starts to "I need this now." The usual links: this is real → it could happen to mine → what I'm doing now won't stop it → something can → this is the thing → it's worth it today. A brand's own chain is in its files (Palace Guard: `mechanism.md`). Things that tend to make a chain hold, as questions, not a template: is it one specific person in one specific situation where the problem is close, or is it everyone, everywhere? Does it meet her where she is (what she already believes and already does about it) before moving her? Does it explain why the problem happens before it offers the fix? When it comes to what she already uses, does it put the product in a different game (it does a different job) instead of claiming to be better? Is there a moment of hope before the product? Is it plausible (it says what the product can't do)? And after she wants the category, does she know why this one, or will she go buy the cheap one? For each link, name the beat that installs it and mark it:
 | Mark | Means |
 |---|---|
 | shown | she watches it happen, the strongest |
@@ -43,6 +43,13 @@ Also list the exits she'll reach for ("not my kid," "I'd notice," "we already ha
 2. She has felt it: the emotion had room to land before anyone offers a way out.
 3. She has wondered how it could have been prevented. The product answers a question she's already asking; it never arrives as an announcement.
 If any of the three is missing at that line, the product is early: say which, and where the reveal should move (Reed, twice: "We reveal the product as the solution too fast. It needs to hammer home the emotions she feels… Then she wonders how she could have fixed/prevented it. Then product intro."). A tease that opens a loop without naming or showing the product ("there's one thing… I'll show you in a minute") is not a reveal and is fine early. Check the other side too: once she's ready, does the script get to the product and sell it properly, or does it stall, or rush the offer?
+
+**D. The engine check: what is this line doing?** Go down the script a line at a time and name each line's job in a few words (installs which belief · answers which objection · opens or closes which loop · keeps her watching · moves to the next link). Then:
+- A line with no job, or a job another line already did, is a cut.
+- Two lines pulling toward different beliefs at the same point is the scatter; pick the one the chain needs there.
+- A link in B that no line is doing is the gap; that's where depth goes ("go deeper" means more on the link that's thin, never more lines).
+- A word that carries weight gets the same question: would the plainer or more concrete word do the job better?
+On my own drafts I do this silently and fix what it finds; on "audit" the jobs go in a table next to the lines.
 
 **Report shape:** one line each on top of any draft I hand over (where she'd scroll · the weakest link · the product's first line and whether she's ready), and the full tables only on "audit."
 

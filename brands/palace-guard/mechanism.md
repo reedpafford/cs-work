@@ -1,0 +1,32 @@
+# Palace Guard — the belief chain and the mechanism (Jack, 2026-12-03)
+> From Jack's walkthrough video (transcript: `archive/palace-guard/jack-belief-chain-video-2026-12.txt`). **Audit set and lookups, not drafting input**; the short version is `voice.md` lines 13–17. Jack's own caveat: "we have yet to test this in the account," so this is the current direction, and what the account shows replaces it. It's the logic to check a script against, never lines to paste: Jack wrote it as a detective talking, and a movie or a story shows these links instead of saying them.
+
+## The chain, in order (the map for the audit's belief-chain check)
+| # | What she has to believe | Notes |
+|---|---|---|
+| 1 | This is about my daughter, in a place she really goes | The hook and lead. Which daughter (college, little, traveling; shy or a fighter) and which dangerous place (a parking lot at night, a bathroom, a gas station, campus, an airport). It doesn't have to be likely today; it's that she'll be somewhere scary eventually, and mom won't be there. A news story or a told story makes it more present. |
+| 2 | She couldn't win that fight | Said from experience, not as an insult: he's never seen it go her way unless she was well trained. It doesn't call her daughter weak, and a mom whose daughter isn't trained (nearly all of them) agrees on her own. No need to argue each alternative down. |
+| 3 | She doesn't have to win it: the only sure way to beat him is to stop it from starting | The hope. She can outsmart him. Without this link the mom just feels beaten; hope is what gets a purchase. |
+| 4 | His weakness is a witness | What a predator is afraid of: one person who catches him can step in, or get his face or his plate, and then police have him fast and he's put away for a long time. Other people are his weak point. |
+| 5 | So her scream is her strongest weapon | He can pick from thousands of women and takes seconds to decide if she's easy; a girl making noise is too risky, so she can decide it for him. This gives her the power. |
+| 6 | But she probably won't scream | Most women freeze (the study he cites: seven in ten froze during an assault); her body locks. And if she does try, he can cover her mouth. The link that makes the product necessary. It lands best after something emotional, not as a cold fact. |
+| 7 | An alarm is the scream that can't freeze | One pull: as loud as an ambulance, a strobe she can be seen by in the dark, louder than her and it doesn't run out of breath; everyone within a long way hears it. He doesn't think twice, he leaves. |
+| 8 | It's her best chance, not a guarantee | "Not a force field," but the best chance she has of not being taken to a second location. Being plausible is part of the sell. |
+| 9 | The wrong alarm fails her | Only after 1–8. The cheap ones: the battery dies, it breaks on a drop, it goes off in her bag and ends up in a drawer. Sets up why this one. |
+| 10 | This is the one | Charges like her phone, takes a real pull so it won't go off by accident, survives a fall (told as something that happened, not as "military grade"). |
+| 11 | Get more than one, now | One for every bag so it's always in reach, and for the people around her (this is what raises the order size); made in small batches and sells out; the guarantee; then the ask. |
+
+## The framing ideas behind it
+- **A different game.** Hooks and bodies that go against pepper spray, guns or self-defense compare us to things that work, which costs belief. The alarm does a different job: it's so she never has to use any of that. The spray objection can still be answered, as "a different job," never "it's worse." (The account may show the opposite; Jack says that would be a test result, not a mistake.)
+- **Witness over noise.** "Loud" is the feature; a witness is the reason. The script should get to who hears it and what they do.
+- **An analogy when a link won't land** (his example: a burglar skips the house with a dog, not because it bites but because it barks and the neighbor hears). One, where the link is weak; not by default.
+- **Concrete over marketing language** in the product lines: what happened to one, not what it's made of.
+- **Words for an older buyer:** say the plain thing ("charges like your phone"), not the spec.
+- **Borrow what's winning.** A framing that's working in the account (he names the second location) can go into other scripts where it fits.
+- **Depth means the thin link.** "Go deeper on the mechanism" is more on a link that isn't landing, not more lines everywhere.
+
+## The back end as tools, each with its job (use what the script needs; `write.md`, the close)
+the wrong-alarm warning (keeps her from buying a cheap one) · the two or three product facts (why this one) · one for every bag, and for the people around her (order size) · small batches and sold out (why now) · the guarantee (risk) · "not affiliated" (trust, in the speaker's own terms) · the share line (reach) · the link and the last push.
+
+## To confirm before it's said as fact
+"The charge lasts for months": Jack wasn't sure. It's a product claim, so it stays out until Reed or Jack confirms it.

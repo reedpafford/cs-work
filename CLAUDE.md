@@ -22,7 +22,7 @@ Reed is the writer and the strategist: the idea, the judgment calls, and the las
 | | Read in full | For |
 |---|---|---|
 | **Drafting set** | the brand's `voice.md` (Reed's words, a few lines) · its `product.md` (facts and offer) · **the reference named in the memo** (the ad being modeled), never one of our own past scripts as a source (Reed, RP36, 2026-12-02: "dont use rp anything as a source, use your brain") · the format file, if the route is a format | writing the outline and the draft |
-| **Audit set** | `craft/principles.md` · `craft/audit.md` · the brand's `craft-notes.md`, `write.md`, `hooks.md`, recent `edits.md` | checking a draft that already exists, and lookups (a product block, an offer line) |
+| **Audit set** | `craft/principles.md` · `craft/audit.md` · the brand's `craft-notes.md`, `mechanism.md` (if it has one), `write.md`, `hooks.md`, recent `edits.md` | checking a draft that already exists, and lookups (a product block, an offer line) |
 Never read `briefs.md`, `edits.md` or another brand's folder while drafting, and never grep a topic as a substitute for reading the references.
 
 1. **"new brief"** → which brand (ask in one line if Reed didn't say), the number (said in chat), then `brands/<brand>/scripts/RP##.md` from the shape below.
@@ -32,7 +32,7 @@ Never read `briefs.md`, `edits.md` or another brand's folder while drafting, and
    - **Brand formula:** what has already won for this brand (`brand.md`), when Reed asks for it.
    - **A format:** song, movie, Zack D, podcast, LFS, static (`craft/formats/`).
    - **Playbook default** when there's no reference and no formula: three hooks, then one shared body (`craft/playbook.md` §4–§9).
-4. **Outline before script.** One line per beat: who says it, what happens, what it does for the sale. Reed gives notes, then I write. Then just the script: no storyboard, timestamps or production notes unless asked.
+4. **Outline before script.** One line per beat: who says it, what happens, what it does for the sale (which belief it installs, in order; one chain, not scattered points). Reed gives notes, then I write. Then just the script: no storyboard, timestamps or production notes unless asked.
 5. **Draft from the drafting set.** Reed writes the front, or I draft from the approved outline when he asks.
 6. **I audit my own draft before Reed sees it, and say so.** Three passes, every draft and every revision; the scanner passing is not an audit (Reed, RP31: "are you following the scripting guide we established?").
    - **Reference check, side by side:** against the ad being modeled, beat for beat. Does each beat do what the reference's beat does (the news in the hook, how it escalates, a concrete event in each point, the narrator's distance)? Does it carry the same fear, desire or urgency? Fix where it doesn't.
@@ -40,6 +40,7 @@ Never read `briefs.md`, `edits.md` or another brand's folder while drafting, and
      - **Cold read:** where she'd scroll and why, what she believes and feels at each point, every loop opened and where it closes, every question she'd ask and where it's answered (Reed, RP35: "see what loops are opened and closing… and audit your own script"). On the first full draft a fresh subagent does this read, given only the script and who the viewer is.
      - **Belief-shift chain:** each belief she needs, in order, and whether its beat is shown, told, weak, missing or out of order.
      - **Product timing:** the line the product first appears on, and whether she's ready for it there (she believes it, she's felt it, she's wondering how to prevent it) or it's early.
+     - **The engine check:** line by line, what is this line doing? A line with no job, or a job already done, is a cut; a belief no line is doing is where the depth goes.
      - Then the plain read: contradictions, lines that don't mean anything, the same point twice, vague claims.
    - **Voice pass:** now the audit set comes in. `craft/audit.md`, `craft/principles.md`, and the copywriter notes (`craft/ai-method.md` §4: why would this person know that, how did they find out, one pain point).
    The draft goes to Reed with a few lines on top: what the reference check changed, where she'd scroll, the weakest link in the chain, and the line the product first appears on.
@@ -103,7 +104,7 @@ A miss adds one line to one file, never a paragraph of doctrine; the same miss t
 │   ├── playbook.md            ← the direct-response playbook (house ethics override it, principle 6)
 │   └── formats/               ← movie · song · podcast · zackd · LFS · broll · text-hooks
 ├── brands/
-│   ├── palace-guard/          ← voice · product · references · craft-notes · brand · write · hooks · levers · spanish · edits · briefs · scripts/
+│   ├── palace-guard/          ← voice · product · references · mechanism · craft-notes · brand · write · hooks · levers · spanish · edits · briefs · scripts/
 │   ├── jupi-hydration/        ← primer-1 · organic · brand · write · hooks · edits · briefs · scripts/
 │   └── _template/             ← what "new brand" copies
 ├── speech-scan.py             ← the scanner: `python3 speech-scan.py <draft.txt>`; `--lfs`, `--movie`
