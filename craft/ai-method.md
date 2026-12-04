@@ -1,9 +1,9 @@
 # How we write with AI (Stefan Georgi's method, adopted 2026-11-29)
-> Source: Stefan Georgi, via @notbradyy (2026-11-25). Wired into CLAUDE.md's writing system and commands; this file is the reasoning and the prompts. Guidance, not a checklist.
+> Source: Stefan Georgi, via @notbradyy (2026-11-25). Wired into CLAUDE.md's drafting notes and commands; this file is the reasoning and the prompts. Guidance, not a checklist.
 
 ## 1. Less context, better references
 - The model treats everything it's given as important and pulls from it. A 15-page brief lost to **product info plus two reference ads**.
-- So drafting runs on a small set (CLAUDE.md, the context rule): the brand's `voice.md` (Reed's five sentences), its `product.md` (facts and offer), and **the reference ad** being modeled. Never one of our own past scripts as a source (Reed, RP36, 2026-12-02). Everything else (`craft/principles.md`, `craft/audit.md`, the brand's `write.md`, `edits.md`, `craft-notes.md`) is the **audit set**: for checking a draft that exists and for lookups, never for drafting.
+- So drafting runs on a small set (CLAUDE.md, Drafting): the brand's `voice.md` (Reed's five sentences), its `product.md` (facts and offer), and **the reference ad** being modeled. Never one of our own past scripts as a source (Reed, RP36, 2026-12-02). Everything else (`craft/principles.md`, `craft/audit.md`, the brand's `write.md`, `edits.md`, `craft-notes.md`) is the **audit set**: for checking a draft that exists and for lookups, never for drafting.
 - **Reed writes `voice.md`, never me.** AI-written brand docs look impressive and make every ad sound like the AI that wrote them. Five sentences, his words, including a restraint rule like "no hype, no shouting."
 - **Skip the avatar matrix.** The model already knows the pain points. A new brand needs the product, the voice and references, not a research doc. Getting ads out matters more.
 

@@ -5,7 +5,7 @@
 > 🚨 Before any write: re-read the script file in `brands/<brand>/scripts/`. Reed's manual edits override my plan. If a line I meant to change was edited by Reed, ask first.
 
 ## Before reading a line
-0. **This is the audit set** (CLAUDE.md, the context rule): open `craft/principles.md`, and the brand's `craft-notes.md` if it has one. If the script models a reference, run the side-by-side reference check before anything below. Examples in this file come from past briefs; they show the kind of problem, never lines to add. Most of them are Palace Guard's, so they say "she," "the mother," "the daughter"; for any other brief read those as that brief's viewer and user.
+0. **These are checking files** (CLAUDE.md, how we work): open `craft/principles.md`, and the brand's `craft-notes.md` if it has one. If the script models a reference, run the side-by-side reference check before anything below. Examples in this file come from past briefs; they show the kind of problem, never lines to add. Most of them are Palace Guard's, so they say "she," "the mother," "the daughter"; for any other brief read those as that brief's viewer and user.
 1. **Re-read the script file** (or the draft Reed pasted). Never audit a prior turn's copy. `git diff brands/` shows what Reed changed since; log those first (CLAUDE.md, Learning from Reed's edits).
 2. **Load:** the persona register (the brand's `brand.md`), `write.md` for the buyer, the offer and the beat bank, the newest product block for this persona (the brand's `brand.md` names it; the brief itself is in `briefs.md`), the swipe if this is a transposition.
 3. **Name the goal in one sentence:** what must the BUYER (the person who pays, not the person who uses it) believe and feel to buy this?
@@ -18,7 +18,7 @@ Apostrophes in contractions (`dont`→`don't`, `im`→`I'm`, `Whats`→`What's`)
 **Copywriter notes, before the teardown (`craft/ai-method.md` §4):** for every claim or fact a speaker states, *why would this person know that?* (give it a source in the line, or cut it); for every jump from feeling to mechanism, *how did she find out?*; and is there one dominant pain point, or three competing ones?
 
 ## The viewer pass — on every draft, before anything else (Reed, 2026-12-02)
-Four checks, in this order. They run in my self-audit on every draft and revision (CLAUDE.md, the writing system, step 6) and open every "audit." The question behind all of them is principle 0: the only thing that exists is the belief shift.
+Four checks, in this order. This is the long form of CLAUDE.md's check: I use it to look, and I report only what the check asks for (belief shift, loops, scatter, the cold read) unless Reed says "audit." Fix by cutting first, then rewording, and add a line only where a link is truly missing. The question behind all of them is principle 0: the only thing that exists is the belief shift.
 **Who the viewer is comes from the brief, never from habit** (Reed, 2026-12-04: "it is not always to women"). The memo's `Viewer:` line says who's watching this ad: a mother, a father, a grandparent, the person who'd use the product, a man in his sixties, whoever. Read as that person. Below, "the viewer" and "they" mean whoever that is.
 
 **A. The cold read: the script through the viewer's eyes.** They're scrolling. They've never heard of the brand, haven't read the memo, and don't know where this is going. Read it once, top to bottom, at speaking pace, as them, and write down only what they'd experience:
