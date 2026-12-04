@@ -22,11 +22,11 @@ Reed is the writer and the strategist: the idea, the judgment calls, and the las
 | | Read in full | For |
 |---|---|---|
 | **Drafting set** | the brand's `voice.md` (Reed's words, a few lines) · its `product.md` (facts and offer) · **the reference named in the memo** (the ad being modeled), never one of our own past scripts as a source (Reed, RP36, 2026-12-02: "dont use rp anything as a source, use your brain") · the format file, if the route is a format | writing the outline and the draft |
-| **Audit set** | `craft/principles.md` · `craft/audit.md` · the brand's `craft-notes.md`, `mechanism.md` (if it has one), `write.md`, `hooks.md`, recent `edits.md` | checking a draft that already exists, and lookups (a product block, an offer line) |
+| **Audit set** | `craft/principles.md` · `craft/audit.md` · `craft/belief-shift.md` (also open at memo time, to choose the belief) · the brand's `craft-notes.md`, `mechanism.md` (if it has one), `write.md`, `hooks.md`, recent `edits.md` | checking a draft that already exists, and lookups (a product block, an offer line) |
 Never read `briefs.md`, `edits.md` or another brand's folder while drafting, and never grep a topic as a substitute for reading the references.
 
 1. **"new brief"** → which brand (ask in one line if Reed didn't say), the number (said in chat), then `brands/<brand>/scripts/RP##.md` from the shape below.
-2. **The memo: a few lines, two minutes.** Why (the evidence) · What (the ad in one line) · **the viewer** (who this ad is for: who they are and what they already do about the problem; it's whoever this brief targets, man or woman, any age, never assumed from the brand's last script) · **Reference** (the ad being modeled, and our script the voice comes from) · **one** pain point · the core emotion · **the belief** (what the viewer believes now → what they need to believe, and the bridge between; the easiest one to move, built on what they already accept) · the route. A new cohort also gets a `Words:` line: that cohort's own words for its problem, pulled from the sources. I draft it, Reed corrects it. No avatar matrix; the deeper questions in `craft/playbook.md` §3 are there when Reed asks for them.
+2. **The memo: a few lines, two minutes.** Why (the evidence) · What (the ad in one line) · **the viewer** (who this ad is for: who they are and what they already do about the problem; it's whoever this brief targets, man or woman, any age, never assumed from the brand's last script) · **Reference** (the ad being modeled, and our script the voice comes from) · **one** pain point · the core emotion · **the belief** (what the viewer believes now → what they need to believe, and the bridge between; the easiest one to move, built on what they already accept; thinking guide: `craft/belief-shift.md`) · the route. A new cohort also gets a `Words:` line: that cohort's own words for its problem, pulled from the sources. I draft it, Reed corrects it. No avatar matrix; the deeper questions in `craft/playbook.md` §3 are there when Reed asks for them.
 3. **The route** is the shape, and the reference picks it:
    - **Model a reference** (the default whenever Reed brings one): follow its structure, register and narrator closely, for our brand. The brand supplies only the product facts, the offer and what its close has to do. **No house habits come along by default**; a past script's setting, character or signature line gets in only if this script needs it, and I say why (Reed, RP31: "Dont force in script tropes… i want the script to make sense and convert").
    - **Brand formula:** what has already won for this brand (`brand.md`), when Reed asks for it.
@@ -80,7 +80,7 @@ A brand is one folder, `brands/<brand>/`: `voice.md` (Reed's words: he writes it
 | "model <ref>" / "model this ad" | `craft/ai-method.md` §2: model the reference's structure closely for our brand; outline first, then the script |
 | "20 concepts like RP##" / "more concepts" | `craft/ai-method.md` §6: twenty concepts, same structure and core emotion, new spokesperson, situation and story; a few sentences each |
 | "30 hooks" / "weirder hooks" | `craft/ai-method.md` §7, with the brand's `hooks.md`: spoken only, one sentence, open loop, fit the format; variations swap the core noun |
-| "proliferate RP##" / "build off this winner" / "iterate" / "why did this lose" | the brand's `levers.md` if it has one, and `craft/playbook.md` §11 (diagnosing and iterating) |
+| "proliferate RP##" / "build off this winner" / "iterate" / "why did this lose" | the brand's `levers.md` if it has one, and `craft/belief-shift.md` (was it the belief or the execution?) and `craft/playbook.md` §11 (diagnosing and iterating) |
 A command with no runbook → ask Reed, don't guess. Distribution, finalize, Notion and account reads are not done here. More runbooks get added as we write.
 
 ## Learning from Reed's edits
@@ -100,6 +100,7 @@ A miss adds one line to one file, never a paragraph of doctrine; the same miss t
 ├── craft/                     ← good copy for any brand (no brand's examples)
 │   ├── ai-method.md           ← how we write with AI: references, outline first, 20 concepts, 30 hooks
 │   ├── principles.md          ← the craft principles 0–9, for the audit pass
+│   ├── belief-shift.md        ← choosing the belief and checking the bridge (memo time and audit), questions not a template
 │   ├── audit.md               ← auto-fix layer + the teardown
 │   ├── playbook.md            ← the direct-response playbook (house ethics override it, principle 6)
 │   └── formats/               ← movie · song · podcast · zackd · LFS · broll · text-hooks
