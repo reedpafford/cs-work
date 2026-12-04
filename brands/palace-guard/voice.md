@@ -1,7 +1,7 @@
 # Palace Guard — voice
 > A starting point, not a finished doc. Lines 1–7 are Reed's notes on scripts, quoted as he wrote them; lines 8–12 are Jack's conversion ideas from the account's first winners, carried over from the old rules file. Assembled 2026-11-30, not authored by Claude. Reed edits or replaces this freely, and his version wins. Part of the drafting set, so it stays this short: no lines from past scripts, no personas, no story habits.
 
-1. **Who's watching:** a mom or a grandmother, and the ad is her fear playing out. "The viewer, our targeted marketing persona IS the mom. She is watching her fears play out."
+1. **Who's watching:** most often a mom or a grandmother, and the ad is her fear playing out. Not always: a brief can be for a dad, a grandfather, or the girl herself, and its memo's `Viewer:` line says which. "The viewer, our targeted marketing persona IS the mom. She is watching her fears play out."
 2. **Who's talking:** a real person telling what happened, and every line has to make sense coming from them. "It just needs to make sense coming from a detective, reporting the story."
 3. **How it sounds:** like a person, plain and direct. "More personable language, less robotic sounding." No filler for its own sake: "I don't like the mandatory ums and stuff."
 4. **Pace:** the fear early, then to the point. "Get the problem/fear established and shown very early on. Less build up, but still telling the story effectively." "We are over explaining, get to the point faster."

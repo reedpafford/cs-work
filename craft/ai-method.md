@@ -16,10 +16,10 @@
 Before any script: a beat outline, one line per beat (who says it, what happens, what it does for the sale). Reed reviews it and gives notes, then I write. Anything structurally dumb gets caught before there's a script. Then **just the script**: no storyboard, timestamps or production notes unless asked (b-roll stays on request).
 
 ## 4. Notes like a copywriter (my self-check, and the notes Reed can give)
-- **Why would she know that?** A 52-year-old mom doesn't know "130 decibels" or "trafficking indicators" unless someone told her; give the line its source (the detective said it, she read it on the box).
-- **How did she find out?** LLMs jump from the emotion straight to the mechanism. Put the discovery in between.
+- **Why would this person know that?** An ordinary person doesn't know a spec or a technical cause unless someone told them (Georgi's example: a 52-year-old woman doesn't know her tap water has heavy metal ions); give the line its source (someone told them, they read it on the box).
+- **How did they find out?** LLMs jump from the emotion straight to the mechanism. Put the discovery in between.
 - **One dominant pain point per ad.** Named in the memo; everything else serves it or goes.
-- **The pain point is a thought she already has, not our argument (Reed, RP33 Palace Guard, 2026-12-01).** "She's on her own" was a conclusion she'd have to be walked to; "it's gotten more dangerous out there than anybody's admitting" is one she walks in with, so the ad confirms it instead of building it. Then it's threaded: each sign's reading, the scene and the close each confirm that same thought again ("when you were her age…"), the way the reference's every sign confirmed "something is coming."
+- **The pain point is a thought the viewer already has, not our argument (Reed, RP33 Palace Guard, 2026-12-01).** In that brief, "she's on her own" was a conclusion the viewer would have to be walked to; "it's gotten more dangerous out there than anybody's admitting" is one they walk in with, so the ad confirms it instead of building it. Then it's threaded: each sign's reading, the scene and the close each confirm that same thought again ("when you were her age…"), the way the reference's every sign confirmed "something is coming."
 - **Too stiff?** "It's the same person from the reference ads, same voice, same style."
 - **Messier is Reed's pass, by hand.** AI is bad at breaking grammar well. I don't fake mess with stock fillers; Reed adds rambling and repetition, and those edits get logged like any other.
 
@@ -33,7 +33,7 @@ The first ad in a new concept or brand is 15 to 30 minutes of back and forth. Af
 **"30 hooks. Avoid the generic ones every LLM would give. Make them weirder. 10x more creative and 10x less generic."**
 - Spoken hook only, one sentence each, no text hook, no explanation.
 - Some will be bad; that's the point of thirty. Reed saves the phrasing he likes.
-- **For variations, swap the core noun**, don't ask for "5 more": "a zip tie on her door handle" → "a flyer under her wiper" → "a water bottle on her tire."
+- **For variations, swap the core noun**, don't ask for "5 more": "filtered water" → "volcanic mineral water" (Georgi's example).
 - **Keep the loop open.** LLMs want to tell the whole story in the hook. Great direct response keeps the loop open for an uncomfortably long time: curiosity heavy, completely open-ended.
 - **The hook fits the format.** A talking-head hook isn't a song hook or a Zack D hook.
-- **An "everyone asks me" hook asks the viewer's own question** (Reed, Palace Guard RP34, 2026-12-01). The question has to be one she already carries, worded the way she'd ask it, so she watches for her answer; a question only the speaker could care about ("what should I get her") is dead.
+- **An "everyone asks me" hook asks the viewer's own question** (Reed, Palace Guard RP34, 2026-12-01). The question has to be one the viewer already carries, worded the way they'd ask it, so they watch for their answer; a question only the speaker could care about ("what should I get her") is dead.
