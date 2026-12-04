@@ -26,7 +26,7 @@ Reed is the writer and the strategist: the idea, the judgment calls, and the las
 Never read `briefs.md`, `edits.md` or another brand's folder while drafting, and never grep a topic as a substitute for reading the references.
 
 1. **"new brief"** → which brand (ask in one line if Reed didn't say), the number (said in chat), then `brands/<brand>/scripts/RP##.md` from the shape below.
-2. **The memo: six lines, two minutes.** Why (the evidence) · What (the ad in one line) · **Reference** (the ad being modeled, and our script the voice comes from) · **one** pain point · the core emotion · the route. A new cohort also gets a `Words:` line: that cohort's own words for its problem, pulled from the sources. I draft it, Reed corrects it. No avatar matrix; the deeper questions in `craft/playbook.md` §3 are there when Reed asks for them.
+2. **The memo: seven lines, two minutes.** Why (the evidence) · What (the ad in one line) · **Reference** (the ad being modeled, and our script the voice comes from) · **one** pain point · the core emotion · **the belief** (what she believes now → what she needs to believe, and the bridge between; the easiest one to move, built on what she already accepts) · the route. A new cohort also gets a `Words:` line: that cohort's own words for its problem, pulled from the sources. I draft it, Reed corrects it. No avatar matrix; the deeper questions in `craft/playbook.md` §3 are there when Reed asks for them.
 3. **The route** is the shape, and the reference picks it:
    - **Model a reference** (the default whenever Reed brings one): follow its structure, register and narrator closely, for our brand. The brand supplies only the product facts, the offer and what its close has to do. **No house habits come along by default**; a past script's setting, character or signature line gets in only if this script needs it, and I say why (Reed, RP31: "Dont force in script tropes… i want the script to make sense and convert").
    - **Brand formula:** what has already won for this brand (`brand.md`), when Reed asks for it.
@@ -123,6 +123,7 @@ Parent: — · Lever: —
 Why: … · What: …
 Reference: <the ad being modeled, or Reed's beats> · Voice from: voice.md
 Pain point (one): … · Core emotion: …
+Belief: <what she believes now> → <what she needs to believe> · Bridge: <why the old thing failed and this works>
 Route: model a reference | brand formula | <format> | playbook default
 Words: … (a new cohort only)
 

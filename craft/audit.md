@@ -27,6 +27,15 @@ Three checks, in this order. They run in my self-audit on every draft and revisi
 - **When she realizes something is being sold,** and whether she's still with it at that moment.
 *On the first full draft and on any "audit," a fresh subagent does this read when one is available: give it the script text and one line on who the viewer is, nothing else (no memo, no brand files, no outline), and ask for the four things above. I wrote the script, so I can't read it cold; a reader that knows the plan confirms the plan. On small revisions I do the read myself.*
 
+**Before the chain: which belief did this ad pick?** (the belief-architecture lesson, `archive/lessons/`, 2026-12-04.) One ad moves one belief: what she believes now → what she needs to believe, with a bridge between. Questions, not a template:
+- **Is it the easiest belief to move?** Look under what she believes now for what she already accepts. Someone who tried the category and was let down is a disappointed believer, not a skeptic: she already believes the problem is real, that this kind of thing can help, and she buys. That's a shorter trip than convincing someone from zero.
+- **Is her current belief validated before it's moved?** She was right to think it, or right to try it; the script agrees with her first.
+- **Does the bridge rest on something she'd call reasonable on its face?** The reason the old thing failed has to tap a belief too; if she has to take the bridge on faith, it isn't one.
+- **Where do the claims come from?** A claim lands harder when it isn't the speaker's ("studies have shown," what she saw, what happened) and when it's specific.
+- **Whose fault was the old failure?** The old solution's, never hers: she was set up to fail.
+- **Does the standard come before the product?** "What a good one needs" first, as someone teaching, then the product shows up as the thing that meets it. She trusts the teaching because nobody's selling yet.
+- **Is authority set up early, for a reason?** It's there so the later claims carry weight, not as a credential for its own sake.
+
 **B. The belief-shift chain.** List, in order, every belief she has to hold for the purchase to make sense, from where she starts to "I need this now." The usual links: this is real → it could happen to mine → what I'm doing now won't stop it → something can → this is the thing → it's worth it today. A brand's own chain is in its files (Palace Guard: `mechanism.md`). Things that tend to make a chain hold, as questions, not a template: is it one specific person in one specific situation where the problem is close, or is it everyone, everywhere? Does it meet her where she is (what she already believes and already does about it) before moving her? Does it explain why the problem happens before it offers the fix? When it comes to what she already uses, does it put the product in a different game (it does a different job) instead of claiming to be better? Is there a moment of hope before the product? Is it plausible (it says what the product can't do)? And after she wants the category, does she know why this one, or will she go buy the cheap one? For each link, name the beat that installs it and mark it:
 | Mark | Means |
 |---|---|
@@ -49,6 +58,7 @@ If any of the three is missing at that line, the product is early: say which, an
 - Two lines pulling toward different beliefs at the same point is the scatter; pick the one the chain needs there.
 - A link in B that no line is doing is the gap; that's where depth goes ("go deeper" means more on the link that's thin, never more lines).
 - A word that carries weight gets the same question: would the plainer or more concrete word do the job better?
+- A line's job can be what it implies, not what it says ("I looked for a long time" says she isn't paid to say this). Name the implication; if a line implies something the chain doesn't want, that's a finding too.
 On my own drafts I do this silently and fix what it finds; on "audit" the jobs go in a table next to the lines.
 
 **Report shape:** one line each on top of any draft I hand over (where she'd scroll · the weakest link · the product's first line and whether she's ready), and the full tables only on "audit."
