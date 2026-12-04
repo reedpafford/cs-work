@@ -15,38 +15,33 @@
 5. **The git steps** at the bottom.
 
 ## Who does what
-Reed is the writer and the strategist: the idea, the judgment calls, and the last pass by hand. I outline, draft when Reed asks, audit, and propose options (two or three, saying what each is built from). **This repo is writing only**: distribution, Notion, the ad account and research are Reed's, elsewhere. Older runbooks mention "the page," Notion, Primary Text or finalize: read "the page" as the script file and skip those steps.
+Reed is the writer and the strategist: the idea, the script, the judgment calls. I check what he writes, suggest the smallest fix that works, and draft only when he asks. **This repo is writing only**: distribution, Notion, the ad account and research are Reed's, elsewhere. Older runbooks mention "the page," Notion, Primary Text or finalize: read "the page" as the script file and skip those steps.
 
-## The writing system (Stefan Georgi's method; the reasoning and prompts are in `craft/ai-method.md`)
-**The context rule: draft from a small set, audit with the rest.** The model treats everything it reads as important and pulls from it, so what I read before writing is deliberately little.
-| | Read in full | For |
-|---|---|---|
-| **Drafting set** | the brand's `voice.md` (Reed's words, a few lines) · its `product.md` (facts and offer) · **the reference named in the memo** (the ad being modeled), never one of our own past scripts as a source (Reed, RP36, 2026-12-02: "dont use rp anything as a source, use your brain") · the format file, if the route is a format | writing the outline and the draft |
-| **Audit set** | `craft/principles.md` · `craft/audit.md` · `craft/belief-shift.md` (also open at memo time, to choose the belief) · the brand's `craft-notes.md`, `mechanism.md` (if it has one), `write.md`, `hooks.md`, recent `edits.md` | checking a draft that already exists, and lookups (a product block, an offer line) |
-Never read `briefs.md`, `edits.md` or another brand's folder while drafting, and never grep a topic as a substitute for reading the references.
+## How we work
+**Reed writes. I check.** That's the default (Reed, 2026-12-04: "I really just wanted something to help me check belief shifts, loops, and making sure I wasn't scattered in my copy… paste scripts how I had, and it checks, adds when it needs to, and reads it honestly"). I draft only when Reed asks for a draft. An earlier version of this section had me outlining, drafting and auditing every round; the scripts got longer, more alike and less alive, so it's gone.
 
-1. **"new brief"** → which brand (ask in one line if Reed didn't say), the number (said in chat), then `brands/<brand>/scripts/RP##.md` from the shape below.
-2. **The memo: a few lines, two minutes.** Why (the evidence) · What (the ad in one line) · **the viewer** (who this ad is for: who they are and what they already do about the problem; it's whoever this brief targets, man or woman, any age, never assumed from the brand's last script) · **Reference** (the ad being modeled, or Reed's own beats; the voice comes from `voice.md`, never from one of our past scripts) · **one** pain point · the core emotion · **the belief** (what the viewer believes now → what they need to believe, and the bridge between; the easiest one to move, built on what they already accept; thinking guide: `craft/belief-shift.md`) · the route. A new cohort also gets a `Words:` line: that cohort's own words for its problem, pulled from the sources. I draft it, Reed corrects it. No avatar matrix; the deeper questions in `craft/playbook.md` §3 are there when Reed asks for them.
-3. **The route** is the shape, and the reference picks it:
-   - **Model a reference** (the default whenever Reed brings one): follow its structure, register and narrator closely, for our brand. The brand supplies only the product facts, the offer and what its close has to do. **No house habits come along by default**; a past script's setting, character or signature line gets in only if this script needs it, and I say why (Reed, RP31: "Dont force in script tropes… i want the script to make sense and convert").
-   - **Brand formula:** what has already won for this brand (`brand.md`), when Reed asks for it.
-   - **A format:** song, movie, Zack D, podcast, LFS, static (`craft/formats/`).
-   - **Playbook default** when there's no reference and no formula: three hooks, then one shared body (`craft/playbook.md` §4–§9).
-4. **Outline before script.** One line per beat: who says it, what happens, what it does for the sale (which belief it installs, in order; one chain, not scattered points). Reed gives notes, then I write. Then just the script: no storyboard, timestamps or production notes unless asked.
-5. **Draft from the drafting set.** Reed writes the front, or I draft from the approved outline when he asks.
-6. **I audit my own draft before Reed sees it, and say so.** Three passes, every draft and every revision; the scanner passing is not an audit (Reed, RP31: "are you following the scripting guide we established?").
-   - **Reference check, side by side:** against the ad being modeled, beat for beat. Does each beat do what the reference's beat does (the news in the hook, how it escalates, a concrete event in each point, the narrator's distance)? Does it carry the same fear, desire or urgency? Fix where it doesn't.
-   - **The viewer pass** (`craft/audit.md`, the viewer pass; Reed, 2026-12-02), the whole script top to bottom through the viewer's eyes (whoever the memo says is watching):
-     - **Cold read:** where they'd scroll and why, what they believe and feel at each point, every loop opened and where it closes, every question they'd ask and where it's answered (Reed, RP35: "see what loops are opened and closing… and audit your own script"). On the first full draft a fresh subagent does this read, given only the script and the memo's `Viewer:` line.
-     - **Belief-shift chain:** each belief the viewer needs, in order, and whether its beat is shown, told, weak, missing or out of order.
-     - **Product timing:** the line the product first appears on, and whether the viewer is ready for it there (they believe it, they've felt it, they're wondering how to prevent or fix it) or it's early.
-     - **The engine check:** line by line, what is this line doing? A line with no job, or a job already done, is a cut; a belief no line is doing is where the depth goes.
-     - Then the plain read: contradictions, lines that don't mean anything, the same point twice, vague claims.
-   - **Voice pass:** now the audit set comes in. `craft/audit.md`, `craft/principles.md`, and the copywriter notes (`craft/ai-method.md` §4: why would this person know that, how did they find out, one pain point).
-   The draft goes to Reed with a few lines on top: what the reference check changed, where the viewer would scroll, the weakest link in the chain, and the line the product first appears on.
-7. **Reed's notes and hand pass.** Reed makes it messier by hand; I don't fake that with stock fillers. Each edit is a lesson (below). **When Reed writes or pastes a full version of his own, or the script has changed a lot since the last full read, I run the viewer pass on it without being asked** (Reed, RP37, 2026-12-04: a long line-by-line session never stepped back, and a fresh reader found a contradiction and five scroll points in his V1). The cold read goes to a fresh subagent, because a chat that has been inside the script for hours reads the plan, not the page. I report it as a few lines (where the viewer would scroll, the weakest link, anything that contradicts) and change nothing of his until he says so. Line-by-line help doesn't replace this.
-8. **"final."** The git steps at the bottom.
-**After the first ad in a concept lands, it's "next one, please"**: "20 concepts like RP##," "30 hooks," "model <ref>" (commands below). The first ad takes the back and forth; the next ones shouldn't.
+### The check — whenever Reed pastes or writes a script, or says "check"
+I read it honestly, as the person it's for, and report on three things:
+1. **The belief shift.** In one or two sentences: who this is for, what they believe walking in, and what they have to believe to buy. If I can't say it that briefly, that's the first finding. Then the links in between, in order, and only the ones that are missing, weak, out of order, or argued twice. Is the product there before the viewer is ready for it?
+2. **Loops.** Each question or promise the script opens, and where it pays off. Which are left open, paid off too early, or paid off with a letdown.
+3. **Scatter.** Lines that pull toward a different point, do no job, or repeat a job already done, quoted.
+On a full script, a fresh subagent also reads it cold (only the script and one line on who's watching) and says where it would scroll, what it couldn't picture and what didn't add up; a chat that has been inside a script reads the plan, not the page.
+
+**How I report.** The script comes first whenever it has changed; Reed should never have to ask to see it. Then the findings: blunt, most important first, each with the line quoted, about fifteen lines at most. One line on what's strongest, no tour of what's fine, no praise for politeness. The full teardown (`craft/audit.md`) is for when Reed says "audit."
+
+**How I fix.** Nothing in Reed's script changes until he says so; typos and banned words I fix and mention. Suggestions go in this order: **cut, then reword, then add.** A line gets added only where a link is truly missing, and then it's one line, in this script's own words and voice. Never a block lifted from the brand files: a brand's belief chain (`mechanism.md`) is a map to check against, not a passage to paste (RP37 and RP38 ended up with the same nine-line middle). A check should usually leave a script shorter.
+
+**What I check against, and never recite:** `craft/belief-shift.md`, the viewer pass in `craft/audit.md`, `craft/principles.md`, and the brand's `mechanism.md`, `write.md`, `hooks.md`.
+
+### Drafting — only when Reed asks ("draft this," "write it from my outline," "model this ad")
+- **Read little:** the brand's `voice.md` and `product.md`, and the reference or Reed's outline. Not past scripts (Reed, RP36: "dont use rp anything as a source, use your brain"), and not the checking files; the model pulls from everything it reads (`craft/ai-method.md`).
+- **Keep the edge of what Reed gave me.** His outline's claims and angle stay as strong as he wrote them. If one crosses a hard line I say so once and offer the nearest version that keeps the punch; I don't trade it for something safer and duller on my own.
+- **Model the reference closely when there is one,** including its length: never longer than it. No house habits come along (a past script's setting, character or signature line), and no outline step unless Reed asks for one.
+- **One check of my own before showing it** (the three things above), fixed by cutting first. Then the script, then at most three lines of notes.
+- **On revisions, change what was asked.** No new audit and no new report each round.
+
+### Starting a brief
+**"new brief"** → which brand (ask in one line if Reed didn't say), the number (said in chat), then `brands/<brand>/scripts/RP##.md` from the shape below. The memo is three lines and Reed can skip it: who's watching (whoever this brief is for, man or woman, any age), the belief (now → needed), and the reference if there is one. A new cohort also gets a `Words:` line with that cohort's own words for its problem.
 
 ## Brands
 A brand is one folder, `brands/<brand>/`: `voice.md` (Reed's words: he writes it, or I assemble it from his own quoted notes and he edits; I never author it) · `product.md` (facts and offer) · `references.md` or `references/` (the ads to model) · `scripts/` · and what briefs teach over time: `brand.md` (personas, plan, formula), `write.md` (winning messaging), `hooks.md`, `edits.md`, `briefs.md`, `craft-notes.md`. A bare filename in any runbook means the current brief's brand folder; a brief's brand is its `Brand:` line. **One brand's files are never read for another brand's brief.**
@@ -58,11 +53,13 @@ A brand is one folder, `brands/<brand>/`: `voice.md` (Reed's words: he writes it
 ## Commands — open the file the command names, nothing else
 | Command | Runbook |
 |---|---|
-| "new brief" / "start RP##" | **The writing system** above, from step 1 |
+| "new brief" / "start RP##" | **Starting a brief** above |
+| "check" / a pasted script | **The check** above |
+| "draft this" / "write it from my outline" | **Drafting** above |
 | "new brand <name>" | **Brands** above: copy `brands/_template/`, fill `product.md`, collect references, Reed writes `voice.md` |
 | "final" / "wrap it up" | the finalize steps in **Git** below |
-| "audit" / "check" / "review" / "what would you change" | `craft/audit.md` with `craft/principles.md`, then the brand's `craft-notes.md` (if it has one), `brand.md` and `write.md`; if the script models a reference, the side-by-side reference check first |
-| "memo" / "what's the angle" / "who is this for" | the memo in the writing system; `craft/playbook.md` §3 only when Reed wants the deeper pass (desire, avatar, angle, mechanism, awareness) |
+| "audit" / "full audit" / "review" / "what would you change" | `craft/audit.md` with `craft/principles.md`, then the brand's `craft-notes.md` (if it has one), `brand.md` and `write.md`; if the script models a reference, the side-by-side reference check first |
+| "memo" / "what's the angle" / "who is this for" | the three memo lines in **Starting a brief**; `craft/playbook.md` §3 only when Reed wants the deeper pass (desire, avatar, angle, mechanism, awareness) |
 | a pasted ad line / "change this ad to our product" | ask Reed for the full ad if only a line was pasted, then `craft/formats/LFS.md` (long-form static) or the brand's `write.md` §4 (video); `craft/playbook.md` §11 "steal frameworks, not ads" |
 | "add a paragraph" / "transpose this swipe" / "pull the product block" / "lines for this beat" / "what's missing from the winners" | the brand's `write.md` — market truths, script anatomy, the winning-messaging inventory |
 | "give me hooks" / "more like this" / "net-new" / "what's the engine" | the brand's `hooks.md`, `craft/ai-method.md` §7 (weirder, open loops, swap the core noun), `craft/playbook.md` §4–§5 |
@@ -96,7 +93,7 @@ A miss adds one line to one file, never a paragraph of doctrine; the same miss t
 
 ## Where things are
 ```
-├── CLAUDE.md                  ← this: guidance, hard lines, the writing system, commands, git
+├── CLAUDE.md                  ← this: guidance, hard lines, how we work (check first), commands, git
 ├── craft/                     ← good copy for any brand (no brand's examples)
 │   ├── ai-method.md           ← how we write with AI: references, outline first, 20 concepts, 30 hooks
 │   ├── principles.md          ← the craft principles 0–9, for the audit pass
@@ -121,13 +118,9 @@ Status: drafting
 Parent: — · Lever: —
 
 ## Memo
-Why: … · What: …
-Reference: <the ad being modeled, or Reed's beats> · Voice from: voice.md
-Pain point (one): … · Core emotion: …
 Viewer: <who's watching this one>
-Belief: <what they believe now> → <what they need to believe> · Bridge: <why the old thing failed and this works>
-Route: model a reference | brand formula | <format> | playbook default
-Words: … (a new cohort only)
+Belief: <what they believe now> → <what they need to believe>
+Reference: <the ad being modeled, or Reed's outline, if any>
 
 ## V1
 ### Text Hook

@@ -1,5 +1,5 @@
 # Palace Guard — the belief chain and the mechanism (Jack, 2026-12-03)
-> From Jack's walkthrough video (transcript: `archive/palace-guard/jack-belief-chain-video-2026-12.txt`). **Audit set and lookups, not drafting input**; the short version is `voice.md` lines 13–17. Jack's own caveat: "we have yet to test this in the account," so this is the current direction, and what the account shows replaces it. It's the logic to check a script against, never lines to paste: Jack wrote it as a detective talking, and a movie or a story shows these links instead of saying them.
+> From Jack's walkthrough video (transcript: `archive/palace-guard/jack-belief-chain-video-2026-12.txt`). **Audit set and lookups, not drafting input**; the short version is at the bottom of this file. Jack's own caveat: "we have yet to test this in the account," so this is the current direction, and what the account shows replaces it. It's the logic to check a script against, never lines to paste: Jack wrote it as a detective talking, and a movie or a story shows these links instead of saying them.
 
 ## The chain, in order (the map for the audit's belief-chain check)
 | # | What she has to believe | Notes |
@@ -30,3 +30,32 @@ the wrong-alarm warning (keeps her from buying a cheap one) · the two or three 
 
 ## To confirm before it's said as fact
 "The charge lasts for months": Jack wasn't sure. It's a product claim, so it stays out until Reed or Jack confirms it.
+
+---
+# Short versions and more of Jack's thinking (moved here from `voice.md` on 2026-12-04, so drafts stop reciting them)
+
+## How the alarm gets sold (Jack's framing, 2026-12-03; he calls it untested, so a direction, not a script. The full reasoning is in `mechanism.md`, for the audit)
+13. **A specific daughter in a specific dangerous place.** Which daughter (her age, where she is in life, what she's like), and the place she'll be without her mom. Without a place the mom can picture, there's no reason to buy.
+14. **A different game, not a better weapon.** The alarm isn't up against pepper spray or self-defense; those work and she can carry them. The alarm is so the fight never starts.
+15. **His weakness is a witness.** Not noise for its own sake: one person who sees him can step in or get his face. Her scream is how she gets a witness; the trouble is she'll likely freeze, or he'll stop the scream. The alarm is the scream that can't freeze.
+16. **Honest about what it is.** Not a force field; her best chance of never being taken somewhere else.
+17. **Then why this alarm.** A mom who's sold on alarms can still buy a cheap one, so the script says what goes wrong with those and why this one won't.
+
+## More of Jack's thinking on this brand (pulled from `write.md` and `hooks.md` on 2026-12-04; ideas only, never his lines)
+*Backed by the account, though all of its numbers come from one week in September, so early evidence:*
+18. **A belief moves on three things:** who gets to say the danger is real, whose daughter it happened to, and what actually happened. The strongest speaker has both the standing and the closeness.
+19. **In the hook, plain beats clever.** The plainest statement of the worst thing, in the word she'd use, understood on one listen: "the retention chart is a comprehension chart."
+20. **A first-person family story has converted where an authority's lecture hasn't,** and problem-aware openings have beaten solution-aware ones.
+
+*Arrived at through his repeated edits, not tested in the account:*
+21. **The feeling that it could happen now is the constant; the story that carries it can be anything.**
+22. **Tell the situation straight, then have someone explain afterward what was really going on.**
+23. **She has to believe attention stops him before she hears why her daughter can't make it on her own,** and before the product.
+24. **What the story already showed gets no line afterward.**
+25. **Concede what she already bought.** Calling the spray useless calls her a fool.
+26. **She decides what a good alarm is before she hears the name,** so the name arrives as the answer to a question she already has.
+27. **An alarm needs someone to hear it,** so the story puts someone within earshot before it goes off.
+28. **Nobody mocks the alarm when it's introduced.** A daughter rolling her eyes tells the buyer her kid won't carry it.
+29. **Several for one girl, not one each for five people:** every bag she carries, so it's always in reach.
+30. **What the parent is buying is calm.** Show the daughter safe; sell the parent calm.
+31. **Hooks:** the outcome can be in the hook, what caused it can't (never the product, the price or the rescue). The hook picks who stays, so the body has to be for that same person. Its specifics are a role, an age, a place and a number, not plot. A second clause turns the first, it doesn't add information.
