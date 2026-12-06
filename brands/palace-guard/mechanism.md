@@ -59,3 +59,13 @@ the wrong-alarm warning (keeps her from buying a cheap one) · the two or three 
 29. **Several for one girl, not one each for five people:** every bag she carries, so it's always in reach.
 30. **What the parent is buying is calm.** Show the daughter safe; sell the parent calm.
 31. **Hooks:** the outcome can be in the hook, what caused it can't (never the product, the price or the rescue). The hook picks who stays, so the body has to be for that same person. Its specifics are a role, an age, a place and a number, not plot. A second clause turns the first, it doesn't add information.
+
+---
+# Moved here from `voice.md` on 2026-12-05, so `voice.md` is only Reed's words
+
+## What converts on this account (Jack's, from the account's first winners)
+8. **One belief does the selling:** her daughter could be assaulted at any moment, and a personal alarm is how you stop it. A story is the best way to put that belief in her head; an ad that doesn't shift it is the wrong ad, however good the copy sounds. The market decides.
+9. **Open unaware or problem-aware.** Nobody wakes up wanting a safety alarm, so the ad has to make the danger present before the product means anything.
+10. **The parent buys, the daughter carries it.** Write to the mom or grandmother. She is careful and not dumb: never naive, never controlling.
+11. **Never too long, only too boring.** Don't cut for runtime; cut the stretch that drags.
+12. **She has to picture it on one listen.** Plain sixth-grade words she already owns, a real number, a real place, a real object; show the feeling, don't name it. The hook says the plain keyword, never a stand-in.
