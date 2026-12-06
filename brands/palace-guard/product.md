@@ -14,7 +14,7 @@
 - **The site's own honesty line:** it is "not a force field"; it buys attention and a head start. Never promise more than that.
 - **One purchase:** no app, no subscription.
 - **Who buys:** a parent or grandparent, 45 to 70; women 65+ have bought the most. **Who carries it:** their daughter or granddaughter (one brief so far sold it for a non-verbal son).
-- **Offer, as spoken:** "buy three, get two free, less than twenty dollars each." Thirty-day guarantee: her money back, and she doesn't have to ship it back (confirmed in the site's refund policy). **The price doesn't match the page right now:** on 2026-12-05 it showed five for $119.99, which is $23.99 each, three for $79.99 and one for $39.99, under an "early Christmas sale" banner. "Less than twenty dollars each" needs Reed's word before it's said again.
+- **Offer, as spoken:** "buy three, get two free, less than twenty dollars each." Thirty-day guarantee: her money back, and she doesn't have to ship it back (confirmed in the site's refund policy). (Reed, 2026-12-05: the spoken price stays "less than twenty dollars each," whatever the page shows that day.)
 - **Who makes it:** "a detective gal" who makes them in small batches and runs out. (The site names her, Grace Foster, a detective for two decades with three daughters; scripts say "a detective gal," per `edits.md`.)
 - **What it does in a story:** it brings attention. Whatever happens on screen has to match the real thing: a keychain, a pin, a siren, a strobe.
 - **Not the differentiator:** the hardware is the same as the best-known competitor's (She's Birdie), so the specs never carry the ad against that brand. Against the cheap ones online they do matter: those break, die or go off in a bag (`mechanism.md`).
