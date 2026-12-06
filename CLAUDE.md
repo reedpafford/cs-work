@@ -29,6 +29,8 @@
 2. **Then an outline:** the reference's beats, in its order, one line each, with what ours says in that slot. Nothing added, nothing "improved." An idea of mine is one line under the outline, not a new beat.
 3. **Reed gives notes and says write. Then just the script:** never longer than the reference, no storyboard, timestamps or production notes, and at most three lines of notes after it.
 
+**Keep the edge of what Reed gave me.** The reference's claims and his own stay as strong as they came. If one crosses a hard line I say so once and offer the nearest version; I don't swap it for something safer on my own (JRP7: I replaced the reel's trick and added a product, and Reed wanted the reel).
+
 No reference? Ask for one. If Reed says go without, outline his beats first, then write on his word. `craft/ai-method.md` has the reasoning and the prompts for concepts and hooks.
 
 ### The check — when Reed pastes a script or says "check"
@@ -51,7 +53,7 @@ His version is the script; I don't argue a change back in. If I can't tell why h
 ## Brands
 A brand is one folder, `brands/<brand>/`. What matters day to day: `voice.md` (Reed's own words, short; I never author it), `product.md` (true facts and the offer), `scripts/`. The rest is history and lookups.
 - **Palace Guard** (`brands/palace-guard/`).
-- **Jupi Hydration** (`brands/jupi-hydration/`): organic AI-avatar posts to an Amazon link. It has no `voice.md` or `product.md` yet; its drafting set is `primer-1.md` (product) and `organic.md` (script rules).
+- **Jupi Hydration** (`brands/jupi-hydration/`): organic AI-avatar posts to an Amazon link. `organic.md` holds its format skeletons, opened only when Reed names one.
 - **"new brand <name>"** → copy `brands/_template/`. It needs three things: product facts in `product.md` from what Reed pastes, two or three reference ads, and five sentences of voice from Reed. No avatar research and no brand formula.
 
 ## Script file shape (`brands/<brand>/scripts/RP##.md`)
