@@ -3,7 +3,7 @@
 
 **Briefs are `JRP##`** (Reed, 2026-11-23), their own series, never `RP##`.
 
-**Before any Jupi script work, read `organic.md`** (how organic scripts work, from the Tankas masterclass; Jupi only). Scripts are in US English: mom, fiber, eight glasses (Reed, 2026-11-23).
+**A draft reads `voice.md`, `product.md` and the reference, nothing else** (2026-12-05). `organic.md` (the Tankas masterclass notes and the format skeletons) is a lookup, opened when Reed names a format from it. Scripts are in US English: mom, fiber, eight glasses (Reed, 2026-11-23).
 
 ## The channel (how this brand is different from Palace Guard)
 Organic, not paid: AI avatar pages on Facebook and Instagram, monetized through an **Amazon affiliate link**. Nobody assigns the brief; Reed picks the direction, so I generate and pressure-test ideas and **push back when one is generic or saturated** (the primer: "being agreeable costs me months"). **The KPI is US reach**; engagement from the wrong geography converts to nothing, so the references, money and vocabulary are American. Tools: Veo 3, Google Flow, Higgsfield, CapCut, ElevenLabs.

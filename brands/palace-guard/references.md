@@ -1,7 +1,5 @@
 # Palace Guard — reference scripts
-> "Reference ads are king." A brief models one ad, and its memo names it: a swipe Reed gives, or one of **our winners, named by Reed.** An unmarked past script is not a drafting source (Reed, RP36: "dont use rp anything as a source, use your brain"). When Reed names one ("like RP14"), read that one in full and not the rest.
-
-**Winners (Reed marks these):** none marked yet.
+> "Reference ads are king." A brief models one ad, and its memo names it: a swipe Reed gives, or the past ad he says this one is closest to. He names it per brief; there's no saved list of winners to keep up. An unmarked past script is not a drafting source (Reed, RP36: "dont use rp anything as a source, use your brain"). When Reed names one ("like RP14"), read that one in full and not the rest.
 
 | Shape | Scripts (in `scripts/`) |
 |---|---|
