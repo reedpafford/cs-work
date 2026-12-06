@@ -29,7 +29,7 @@
 the wrong-alarm warning (keeps her from buying a cheap one) · the two or three product facts (why this one) · one for every bag, and for the people around her (order size) · small batches and sold out (why now) · the guarantee (risk) · "not affiliated" (trust, in the speaker's own terms) · the share line (reach) · the link and the last push.
 
 ## To confirm before it's said as fact
-"The charge lasts for months": Jack wasn't sure. It's a product claim, so it stays out until Reed or Jack confirms it.
+"The charge lasts for months": Jack wasn't sure. It's a product claim, so it stays out until Reed or Jack confirms it. *(2026-12-05: the product page now says "It lasts for months," so this one is confirmed; `product.md` wins.)*
 
 ---
 # Short versions and more of Jack's thinking (moved here from `voice.md` on 2026-12-04, so drafts stop reciting them)
