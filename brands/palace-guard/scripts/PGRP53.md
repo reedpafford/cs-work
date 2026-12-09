@@ -65,9 +65,9 @@ Jenna (realizing): And somebody would have to already be on top of her for it to
 Carol: Exactly. Not bad to have, but it can’t be the only option
 Jenna (scroll stops on the alarm): Wait, what was that? A personal alarm?
 
-**Detective (on the laptop, caught in the middle of a video): Twenty years of cases taught me one thing about these men.**
-**Detective (on the laptop): They need it quiet, and they need nobody looking.**
-**Detective (on the laptop): The second people turn around, he’s done. He would rather run than be seen.**
+**Detective (on the laptop, caught in the middle of a video): Twenty years of cases taught me one thing about these men. They need nobody looking.**
+**Detective (on the laptop): Because the second people look, they see his face. His car. His plate. Somebody’s already calling the police.**
+**Detective (on the laptop): He can’t take a girl in front of a crowd, and he knows it. So he runs.**
 Detective (on the laptop): ..That’s why I started making these. The Palace Guard personal alarm.
 (she holds up a small alarm on a keychain)
 Detective (on the laptop): She pulls the pin, and it’s a siren as loud as an ambulance, with a strobe light. Everybody within two football fields hears it.
