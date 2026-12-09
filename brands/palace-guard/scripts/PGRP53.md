@@ -68,10 +68,10 @@ Jenna (scroll stops on the alarm): Wait, what was that? A personal alarm?
 **Detective (on the laptop, caught in the middle of a video): Twenty years of cases taught me one thing about these men.**
 **Detective (on the laptop): They need it quiet, and they need nobody looking.**
 **Detective (on the laptop): The second people turn around, he’s done. He would rather run than be seen.**
-Detective (on the laptop): ..Thats why I started making these. The Palace Guard personal alarm.
+Detective (on the laptop): ..That’s why I started making these. The Palace Guard personal alarm.
 (she holds up a small alarm on a keychain)
 Detective (on the laptop): She pulls the pin, and it’s a siren as loud as an ambulance, with a strobe light. Everybody within two football fields hears it.
-Detective (on the laptop): It’s the exact opposite of what he wants: its non-stop, unignorable attention.
+Detective (on the laptop): It’s the exact opposite of what he wants: it’s non-stop, unignorable attention.
 Detective (on the laptop): And listen, the cheap ones out there on amazon break, die, or go off in her bag. This one takes a real pull, and it charges like your phone. And it’s not a weapon, so she can carry it anywhere. Work, school, through the airport.
 Detective (on the laptop): If you have a loved one you worry about, this could save their life. Click the link below to get one for them while they’re still in stock.
 
