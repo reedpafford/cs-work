@@ -13,6 +13,7 @@
 ## What a chat reads
 - **To draft:** the brand's `voice.md`, its `product.md`, and the reference. Nothing else.
 - **To check:** the script, its memo, and `product.md` for the facts. Nothing else.
+- **To write text hooks (plates):** the brand's `plates.md`, Reed's own plates. Three options per variation in that shape, no explanation.
 - **Everything else** (`craft/`, the brand's other files, past scripts) stays closed unless Reed names it or uses a command that does (`craft/commands.md`). One brand's files are never read for another brand's brief. Our past scripts are not a drafting source unless Reed names one as the reference.
 - **Stay current.** Before drafting or checking, pull `origin/main` into the branch without comment, so the product facts aren't stale (RP42 flagged true claims against an old `product.md`).
 
@@ -26,7 +27,7 @@
 
 ### Modeling a reference — "reference ads are king"
 1. **The transcript first,** word for word, in chat. Reed often writes from it himself (RP41).
-2. **Then an outline:** the reference's beats, in its order, one line each, with what ours says in that slot. Nothing added, nothing "improved." An idea of mine is one line under the outline, not a new beat.
+2. **Then an outline.** First one line on exactly who this script is for and the one fear or want it presses on (this daughter, this place, this moment), not the brand's buyer in general. Then the reference's beats, in its order, one line each: what ours says in that slot and **what she is feeling there**, through to what she feels when she buys. A beat where she feels nothing is the one to fix (RP52: a list of tips nobody felt; Reed: "these suck"). Nothing added, nothing "improved." An idea of mine is one line under the outline, not a new beat.
 3. **Reed gives notes and says write. Then just the script:** never longer than the reference, no storyboard, timestamps or production notes, and at most three lines of notes after it.
 
 **Keep the edge of what Reed gave me.** The reference's claims and his own stay as strong as they came. If one crosses a hard line I say so once and offer the nearest version; I don't swap it for something safer on my own (JRP7: I replaced the reel's trick and added a product, and Reed wanted the reel).
