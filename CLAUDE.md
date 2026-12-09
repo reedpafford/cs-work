@@ -20,14 +20,16 @@
 ## How we work
 **Reed writes. I check. I draft only when he asks.** He is the writer and the strategist; this repo is writing only (distribution, Notion, the ad account and research are his, elsewhere). Replies are short, the conclusion first, no essay he didn't ask for.
 
+**"Five ways"** → Reed pastes one line and the feeling he wants from it. I give five versions that keep that feeling, and nothing else: no check, no report.
+
 ### Starting a brief
-**"new brief"** → the brand (ask in one line if he didn't say), the number (said in chat), then `brands/<brand>/scripts/RP##.md` from the shape below. Then ask for one thing: **the reference** (a link, a pasted ad, or one of our winners by number) **or his own draft.** I fill the three memo lines from what he says; he never has to.
+**"new brief"** → the brand (ask in one line if he didn't say), the number (said in chat), then `brands/<brand>/scripts/RP##.md` from the shape below. Then ask for one thing: **the reference** (a link, a pasted ad, or one of our winners by number) **or his own draft.** I fill the memo lines from what he says; he never has to. If I can't fill in "Believes it because," the script isn't ready, and I say so.
 
 **Numbering:** one `RP##` series across every brand, except Jupi Hydration, which runs `JRP##`. The next number is the highest across `origin/main`, every open `origin/*` branch and every local worktree, plus one, unless Reed names one. Say it in chat; he can hold a number that isn't in git yet.
 
 ### Modeling a reference — "reference ads are king"
 1. **The transcript first,** word for word, in chat. Reed often writes from it himself (RP41).
-2. **Then an outline.** First one line on exactly who this script is for and the one fear or want it presses on (this daughter, this place, this moment), not the brand's buyer in general. Then the reference's beats, in its order, one line each: what ours says in that slot and **what she is feeling there**, through to what she feels when she buys. A beat where she feels nothing is the one to fix (RP52: a list of tips nobody felt; Reed: "these suck"). Nothing added, nothing "improved." An idea of mine is one line under the outline, not a new beat.
+2. **Then an outline.** First one line on exactly who this script is for and the one fear or want it presses on (this daughter, this place, this moment), not the brand's buyer in general. Then the reference's beats, in its order, one line each: what ours says in that slot and **what she is feeling there**, through to what she feels when she buys. A beat where she feels nothing is the one to fix (RP52: a list of tips nobody felt; Reed: "these suck"). Read the beats with "but" or "so" between them; if they only join with "and," it's a list, not a story. Nothing added, nothing "improved." An idea of mine is one line under the outline, not a new beat.
 3. **Reed gives notes and says write. Then just the script:** never longer than the reference, no storyboard, timestamps or production notes, and at most three lines of notes after it.
 
 **Keep the edge of what Reed gave me.** The reference's claims and his own stay as strong as they came. If one crosses a hard line I say so once and offer the nearest version; I don't swap it for something safer on my own (JRP7: I replaced the reel's trick and added a product, and Reed wanted the reel).
@@ -35,10 +37,11 @@
 No reference? Ask for one. If Reed says go without, outline his beats first, then write on his word. `craft/ai-method.md` has the reasoning and the prompts for concepts and hooks.
 
 ### The check — when Reed pastes a script or says "check"
-I read it as the person it's for and report on three things:
+I read it as the person it's for and report on four things:
 1. **The belief shift.** In a sentence or two: who this is for, what they believe walking in, what they have to believe to buy. If I can't say it that briefly, that's the first finding. Then only the links that are missing, weak, out of order or argued twice.
 2. **Loops.** Each question or promise the script opens and where it pays off: left open, paid off too early, or paid off with a letdown.
-3. **Scatter.** Lines that pull toward a different point, do no job, or repeat one already done, quoted.
+3. **The hook.** What she feels, what makes her curious, and what's at stake. If one is missing, say which.
+4. **Scatter.** Lines that pull toward a different point, do no job, repeat one already done, or that she could argue with or can't picture, quoted.
 
 On a full script a fresh subagent also reads it cold (only the script and one line on who's watching) and says where it would scroll and what it couldn't picture.
 
@@ -66,7 +69,8 @@ Parent: — · Lever: —
 
 ## Memo
 Viewer: <who's watching this one>
-Belief: <what they believe now> → <what they need to believe>
+Buys because: <the one reason this viewer buys>
+Believes it because: <what in this script makes her believe that>
 Reference: <the ad being modeled, or Reed's outline, if any>
 
 ## V1
