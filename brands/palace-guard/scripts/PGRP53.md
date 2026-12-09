@@ -19,6 +19,30 @@ Carol: Lord, please watch over my grandchildren and protect them from this crazy
 Jenna: Mom?
 (the body picks up in SCENE 1)
 
+## V2 - The news, then the prayer
+### Script
+**[HOOK — Carol’s bedroom, night]**
+**(close on a small TV on the dresser: a real news report of a girl abducted on her way home from school)**
+**(Carol sits on the edge of her bed in her nightgown, watching, the remote in her lap)**
+**(the report ends; she turns the TV off and sits in the dark for a second)**
+**(she gets down on her knees at the side of the bed and folds her hands)**
+**Carol: Lord, please watch over my grandchildren and protect them from this crazy world. Amen.**
+**(the floor creaks; Jenna is standing in the doorway)**
+**Jenna: Mom?**
+**(the body picks up in SCENE 1)**
+
+## V3 - Caught on camera
+### Script
+**[HOOK — Carol’s bedroom, night]**
+**(full screen: real doorbell or security camera footage from the news; a girl walking down a sidewalk, a man coming up fast behind her, and she runs)**
+**(pull back: it’s on the small TV on Carol’s dresser)**
+**(Carol is sitting on the edge of her bed with her hand over her mouth)**
+**(she hits rewind and watches it again)**
+**(the floor creaks; Jenna is standing in the doorway)**
+**Jenna: Mom? It’s midnight. What are you watching?**
+**(Carol turns the TV off)**
+**(the body picks up in SCENE 1 at “Are you that worried about the kids?”)**
+
 ## Body
 ### Script
 [SCENE 1 — Carol’s bedroom, the same moment]
@@ -65,14 +89,13 @@ Jenna (realizing): And somebody would have to already be on top of her for it to
 Carol: Exactly. Not bad to have, but it can’t be the only option
 Jenna (scroll stops on the alarm): Wait, what was that? A personal alarm?
 
-**Detective (on the laptop, caught in the middle of a video): Twenty years of cases taught me one thing about these men. They need nobody looking.**
-**Detective (on the laptop): Because the second people look, they see his face. His car. His plate. Somebody’s already calling the police.**
-**Detective (on the laptop): He can’t take a girl in front of a crowd, and he knows it. So he runs.**
-Detective (on the laptop): ..That’s why I started making these. The Palace Guard personal alarm.
+Detective (on the laptop, caught in the middle of a video): Twenty years of cases taught me one thing about these men. They need nobody looking.
+Detective (on the laptop): Because the second people look, they see his face. His car. His plate. Somebody’s already calling the police.
+Detective (on the laptop): He can’t take a girl in front of a crowd, and he knows it. So he runs.
+Detective (on the laptop): That’s why I started making these. The Palace Guard personal alarm.
 (she holds up a small alarm on a keychain)
 Detective (on the laptop): She pulls the pin, and it’s a siren as loud as an ambulance, with a strobe light. Everybody within two football fields hears it.
-Detective (on the laptop): It’s the exact opposite of what he wants: it’s non-stop, unignorable attention.
-Detective (on the laptop): And listen, the cheap ones out there on amazon break, die, or go off in her bag. This one takes a real pull, and it charges like your phone. And it’s not a weapon, so she can carry it anywhere. Work, school, through the airport.
+Detective (on the laptop): It’s the exact opposite of what he wants.
 Detective (on the laptop): If you have a loved one you worry about, this could save their life. Click the link below to get one for them while they’re still in stock.
 
 (Carol hands her the phone)
@@ -82,7 +105,7 @@ Jenna: That’s kinda expensive. Is there anything on Amazon?
 
 (they go to amazon)
 Jenna (reading): Died after two weeks. Cheap. Do not buy.
-Jenna (reading): Went off in my purse in the middle of church. 
+Jenna (reading): Went off in my purse in the middle of church. Returning.
 Jenna (reading): Fell right off the keyring and broke. I would not count on this with my life.
 
 (carol looks to jenna with a ‘you know what you have to do’ look)
@@ -95,22 +118,11 @@ Carol: Then that’s five. One for every one of them.
 (Jenna looks at her, content then clicks order)
 
 [SCENE 4 — the driveway, a week later, morning]
-**(Carol sets a small box on the hood of the car; the grandkids crowd around)**
-**Mason: What is it?**
-**Carol: Something I want each of you to carry.**
-**Ava: Grandma, what if it goes off in class?**
-**(Mason grabs one and tugs at the pin; nothing happens)**
-**Carol: It takes a real pull. That’s why I picked this one.**
-**Lily: What does it sound like?**
-**(Carol pulls the pin; the siren screams and the strobe flashes across the driveway; all three kids cover their ears)**
-**(she pushes the pin back in and it stops)**
-**Ava: Okay, that’s actually really loud.**
-**Lily: Can I have the pink one?**
-**Ava: I call purple.**
-**(Ava clips the purple one onto her car keys)**
-**Carol: You keep this on you. Promise me.**
-**Ava: I promise, Grandma.**
-**(Jenna watches from the doorway and smiles)**
+(Carol gets the alarms in the mail, and clips it onto the kids keys, backpack, etc.)
+Carol: These will keep you guys safe. If anything ever feels off, just pull it. Hopefully you never have to use it. This is just in case.
+Mason (doesn’t take too much thought): Sweet! It’s blue! Thanks grandma!
+Ava (more caring): Thank you for caring about us. 
+(carol happy, the grandkids hug her)
 
 [SCENE 5 — the high school parking lot, dusk, weeks later]
 (Ava walks out of the gym with her bag, laughing on the phone)
@@ -144,11 +156,12 @@ Ava (on the phone): I’m safe. I pulled it, but I’m safe.
 Jenna: Can I pray with you?
 (Carol takes her hand)
 
-[CLOSE — product shots]
-**Carol (V.O.): For years my daughter thought I worried too much. I don’t think she does anymore.**
-**Carol (V.O.): I couldn’t be in that parking lot. Nobody’s grandma can be everywhere.**
-**Carol (V.O.): But when Ava pulled that pin, the whole lot came running, and he ran the other way.**
-**Carol (V.O.): I still pray for those kids every night. Now they carry something too.**
-**Carol (V.O.): The detective gal makes them in small batches and they run out, so right now it’s buy three, get two free, less than twenty dollars each.**
-**Carol (V.O.): If you don’t love it, you get your money back, and you don’t even have to send it back.**
-**Carol (V.O.): Tap the link and get one for every grandbaby you pray for.**
+[CLOSE — product shots] 
+Carol (V.O.): I have always worried about my grandkids safety. I pray about it every night.
+Carol (V.O.): I watch the news, I see what goes on. They don’t understand.
+Carol (V.O.): And they don’t have to. But it’s my job to make sure they’re prepared.
+Carol (V.O.): I’m thankful that alarm was on Ava’s keys before something happened. I know not every grandparent can say the same. 
+Carol (V.O.): When I bought mine, they were running the buy 3, get 2 free sale. The last I checked they still are, but stock is getting low.
+Carol (V.O.): If the buy now button shows up on your screen, you’re not too late.
+Carol (V.O.): If you have been praying for your grandkids, wishing them safety, don’t wait until something happens to act.
+Carol (V.O.): Protect them today. And share this with every mom and grandmom you know, to protect their children from getting abducted or assaulted.
