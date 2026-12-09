@@ -1,8 +1,8 @@
 # PGRP53 — Grandma's prayer
 Brand: Palace Guard · Persona: Grandma, with her daughter (the mom) · Awareness: UA · Format: Movie
-Status: drafting
+Status: final
 Parent: — · Lever: —
-Cast: Carol (68, the grandma) · Jenna (her daughter, 40s) · Ava (17) · Lily (14) · Mason (9) · Coach Reyes · the man in the lot
+Cast: Carol (68, the grandma) · Jenna (her daughter, 40s) · Ava (17) · Lily (14) · Mason (9) · Coach Reyes · the man in the lot · the detective (on the laptop)
 
 ## Memo
 Viewer: a grandmother who prays over her grandkids and feels her own kids think she worries too much
@@ -21,27 +21,27 @@ Jenna: Mom?
 
 ## V2 - The news, then the prayer
 ### Script
-**[HOOK — Carol’s bedroom, night]**
-**(close on a small TV on the dresser: a real news report of a girl abducted on her way home from school)**
-**(Carol sits on the edge of her bed in her nightgown, watching, the remote in her lap)**
-**(the report ends; she turns the TV off and sits in the dark for a second)**
-**(she gets down on her knees at the side of the bed and folds her hands)**
-**Carol: Lord, please watch over my grandchildren and protect them from this crazy world. Amen.**
-**(the floor creaks; Jenna is standing in the doorway)**
-**Jenna: Mom?**
-**(the body picks up in SCENE 1)**
+[HOOK — Carol’s bedroom, night]
+(TV is playing a real news report of a girl abducted on her way home from school)
+(Carol sits on the edge of her bed in her nightgown, watching, the remote in her lap)
+(the report ends; she turns the TV off and sits in the dark for a second)
+(she gets down on her knees at the side of the bed and folds her hands)
+Carol: Lord, please watch over my grandchildren and protect them from this crazy world. Amen.
+(the floor creaks; Jenna is standing in the doorway)
+Jenna: Mom?
+(the body picks up in SCENE 1)
 
 ## V3 - Caught on camera
 ### Script
-**[HOOK — Carol’s bedroom, night]**
-**(full screen: real doorbell or security camera footage from the news; a girl walking down a sidewalk, a man coming up fast behind her, and she runs)**
-**(pull back: it’s on the small TV on Carol’s dresser)**
-**(Carol is sitting on the edge of her bed with her hand over her mouth)**
-**(she hits rewind and watches it again)**
-**(the floor creaks; Jenna is standing in the doorway)**
-**Jenna: Mom? It’s midnight. What are you watching?**
-**(Carol turns the TV off)**
-**(the body picks up in SCENE 1 at “Are you that worried about the kids?”)**
+[HOOK — Carol’s bedroom, night]
+(full screen: real doorbell or security camera footage from the news; a girl walking down a sidewalk, a man coming up fast behind her, and she runs)
+(pull back: it’s on the small TV on Carol’s dresser)
+(Carol is sitting on the edge of her bed with her hand over her mouth)
+(she hits rewind and watches it again)
+(the floor creaks; Jenna is standing in the doorway)
+Jenna: Mom? It’s midnight. What are you watching?
+(Carol turns the TV off)
+(the body picks up in SCENE 1 at “Are you that worried about the kids?”)
 
 ## Body
 ### Script
@@ -141,13 +141,13 @@ Coach Reyes: Hey! Get away from her!
 The man: Dammit! 
 (the man turns around and runs off, as if running away)
 
-
 [SCENE 6 — Carol’s kitchen, the same minute]
 (Carol is at the table with her Bible open and a cup of tea going cold)
-(her phone buzzes)
+(ava comes in the room, distressed)
 Carol: Hi, sweetheart.
-Ava (on the phone): Grandma?
-Ava (on the phone): I’m safe. I pulled it, but I’m safe.
+Ava: Grandma?
+Ava: I’m safe. I pulled it, but I’m safe.
+(they embrace)
 
 [SCENE 7 — Carol’s bedroom, that night]
 (Carol kneels at the side of her bed again)
